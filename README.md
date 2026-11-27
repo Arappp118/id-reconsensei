@@ -1,13 +1,23 @@
-# ReconSensei v1.0 ⚔️
+<div align="center">
+
+# ⚔️ ReconSensei v1.0
 ### *Indonesian Domain Enumeration, OSINT Asset Inventory & Live Probing Deck*
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-1.0.0-00ff66?style=for-the-badge&logo=gnubash&logoColor=black" alt="Version">
-  <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Dependencies-Zero%20External%20Libs-00d4ff?style=for-the-badge" alt="Dependencies">
-  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Parrot%20%7C%20Kali-lightgrey?style=for-the-badge&logo=linux&logoColor=black" alt="Platform">
-  <img src="https://img.shields.io/badge/Scope-Passive%20OSINT%20%26%20Recon-red?style=for-the-badge" alt="Scope">
-</p>
+[![Version](https://img.shields.io/badge/Version-1.0.0-00ff66?style=for-the-badge&logo=gnubash&logoColor=black)](https://github.com/Arappp118/id-reconsensei)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External%20Libs-00d4ff?style=for-the-badge)](requirements.txt)
+[![License](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Parrot%20%7C%20Kali-lightgrey?style=for-the-badge&logo=linux&logoColor=black)](#%EF%B8%8F-persyaratan-sistem)
+[![Scope](https://img.shields.io/badge/Scope-Passive%20OSINT%20%26%20Recon-ef4444?style=for-the-badge)](#%EF%B8%8F-disclaimer-hukum--etika)
+
+[📖 Ringkasan](#-ringkasan-overview) •
+[✨ Fitur Utama](#-fitur-utama) •
+[🖥️ Tampilan & Menu TUI](#%EF%B8%8F-tampilan--daftar-menu-tui) •
+[🔄 Alur Sistem](#-alur--flow-sistem) •
+[🧠 Algoritma](#-algoritma--logika-internal) •
+[🎮 Cara Penggunaan](#-cara-penggunaan)
+
+</div>
 
 ```text
    ██████╗ ███████╗ ██████╗ ██████╗ ███╗   ██╗███████╗███████╗███╗   ██╗███████╗███████╗██╗
@@ -26,24 +36,80 @@
 
 ## 📖 Ringkasan (Overview)
 
-**ReconSensei v1.0** adalah tool CLI dan TUI (Terminal User Interface) berbasis Python 3 *standard library* untuk enumerasi domain Indonesia (`.go.id`, `.ac.id`, `.sch.id`, dan subdomain CSIRT), pengelolaan inventaris aset OSINT, *passive subdomain harvesting* melalui Certificate Transparency (`crt.sh`), sanitasi daftar target, dan *live DNS/HTTP probing* multi-thread.
+**ReconSensei v1.0** adalah tool **CLI & Terminal UI (TUI)** berbasis **100% Python 3 Standard Library** yang dirancang untuk enumerasi domain ekosistem Indonesia (`.go.id`, `.ac.id`, `.sch.id`, dan subdomain CSIRT), pengelolaan inventaris aset OSINT, *passive subdomain harvesting* via Certificate Transparency (`crt.sh`), sanitasi daftar target yang berantakan/rusak, serta *live DNS & HTTP/HTTPS probing* secara paralel.
 
-Dirancang ringan tanpa dependensi pihak ketiga eksternal (*zero external dependencies*), ReconSensei dapat langsung dijalankan di lingkungan Linux (Parrot OS, Kali Linux, Ubuntu, Debian) maupun terminal lain yang memiliki Python 3.8+.
+Karena tidak bergantung pada library pihak ketiga (`pip install` tidak diperlukan), ReconSensei sangat ringan, portabel, dan siap langsung dipakai di Parrot Security OS, Kali Linux, Ubuntu, Debian, maupun distribusi Linux/macOS lainnya.
 
 ---
 
 ## ✨ Fitur Utama
 
-| Fitur | Deskripsi |
-| :--- | :--- |
-| 🏛️ **Katalog Target Indonesia Offline** | Database lokal (`data/domains.json`) berisi **955 domain terkurasi**: **632** Pemerintah (`.go.id` pusat & daerah), **285** Pendidikan (`.ac.id` PTN, PTS, Politeknik/Poltekkes), **29** CSIRT resmi, dan **9** Sekolah (`.sch.id`). |
-| ⚡ **Live Probe Engine 1.0** | Pengujian paralel berbasis `ThreadPoolExecutor` (default 25 worker) untuk resolusi DNS, deteksi CNAME, HTTP/HTTPS status code (`200`, `301/302`, `401/403`, `5xx`, `DEAD`, `TIMEOUT`), pengambilan `<title>`, dan banner `Server`. |
-| 🔍 **Tech Stack Fingerprinting** | Deteksi otomatis web server (*Nginx, Apache, IIS, Cloudflare, LiteSpeed, OpenResty*) dan stack/CMS (*PHP, ASP.NET, Laravel, CodeIgniter, WordPress, Joomla, Moodle, Drupal*). |
-| 🌐 **Passive Subdomain Harvester (`crt`)** | Pengambilan subdomain pasif dari Certificate Transparency Logs (`crt.sh`) tanpa menyentuh server target secara langsung. |
-| 🛰️ **Live Discovery Feed (`pull-new`)** | Menarik sertifikat SSL baru berdasarkan pola TLD/domain (default `go.id`) dan membandingkannya dengan `domains.json` untuk menemukan target baru yang belum terdaftar. |
-| 🧹 **Smart Sanitizer & Deduplicator (`merge`)** | Ekstraktor domain *boundary-aware* yang mampu memisahkan domain tergabung tanpa spasi/baris baru, menghapus protokol/port/path/`www.`/wildcard `*.`, dan menyaring ekstensi non-domain. |
-| 🎯 **Google Dorks Generator** | Menghasilkan template kueri dork pasif siap pakai untuk dokumen sensitif, portal login/admin/SSO, direktori terbuka, dan kontak CSIRT/RFC 2350. |
-| 📁 **Multi-Format & Lazyhunter Export** | Ekspor hasil probe ke `.txt`, `.csv`, `.json`, serta pembuatan struktur folder `target_output/<domain>/` secara otomatis. |
+| Modul | Fitur | Kemampuan Teknis |
+| :--- | :--- | :--- |
+| 🏛️ **Asset Catalog** | **Katalog Target Indonesia Offline** | Database lokal terkurasi (`data/domains.json`) memuat **955 domain resmi**: Pemerintah (`.go.id`), Kampus (`.ac.id`), CSIRT resmi, dan Sekolah (`.sch.id`). |
+| ⚡ **Live Prober** | **Live Probe Engine 1.0** | Pengujian multi-thread (`ThreadPoolExecutor`, default 25 worker) untuk resolusi DNS, CNAME, HTTP/HTTPS status code, `<title>`, dan banner `Server`. |
+| 🔍 **Fingerprinter** | **Tech Stack Detector** | Mendeteksi otomatis web server, CDN/WAF banner, bahasa server, dan CMS/framework populer dari header HTTP, cookie, dan HTML body. |
+| 🌐 **CT Harvester** | **Passive Subdomain Harvester (`crt`)** | Mengambil daftar subdomain dari *Certificate Transparency Logs* (`crt.sh`) secara pasif tanpa mengirim paket ke server target. |
+| 🛰️ **New Cert Feed** | **Live Discovery Feed (`pull-new`)** | Menarik sertifikat SSL terbaru berdasarkan zona/domain (`go.id`, `ac.id`, dll.), membandingkan dengan DB lokal, dan menawarkan *auto-inject*. |
+| 🧹 **Sanitizer** | **Smart Deduplicator & Normalizer (`merge`)** | Ekstraktor *boundary-aware* untuk memisahkan domain yang menempel tanpa spasi/baris baru, menghapus protokol/port/path/`www.`/wildcard, dan deduplikasi. |
+| 🎯 **Dork Engine** | **Google Dorks Generator** | Menghasilkan 4 template dork OSINT pasif siap pakai untuk dokumen sensitif, portal login/SSO, *open directory*, dan kontak CSIRT / RFC 2350. |
+| 📁 **Exporter** | **Multi-Format & Target Folder** | Ekspor hasil ke `.txt`, `.csv`, `.json`, serta pembuatan struktur folder kerja `target_output/<domain>/` secara otomatis. |
+
+### 📊 Komposisi Database Lokal (`data/domains.json`)
+Total **955 domain terverifikasi** tersimpan siap pakai secara offline:
+
+| Kategori | Jumlah | Cakupan Utama |
+| :--- | :---: | :--- |
+| **`pemerintah`** | **632** | Pemda Kab/Kota (`489`), Kementerian/Lembaga Pusat (`141`), Pemprov (`2` tag khusus + pemprov lain di pemda/pusat) |
+| **`pendidikan`** | **285** | PTS Unggulan (`217`), PTN & Institut (`37`), Politeknik & Poltekkes (`31`) |
+| **`csirt`** | **29** | Subdomain CSIRT resmi instansi pusat & pemerintah daerah |
+| **`sekolah`** | **9** | Sampel domain institusi sekolah (`.sch.id`) |
+
+**Filter Wilayah (`--region`) yang tersedia:** `kalimantan` (`56`), `sumatera` (`94`), `jawa` (`116`), `sulawesi` (`108`), `bali_nusa_tenggara` (`52`), `maluku` (`19`), `papua` (`46`), `pusat_dan_kementerian` (`141`), dan `nasional` (`323`).
+
+### 🔍 Teknologi yang Dideteksi (`detect_technologies`)
+- **Web Server / Infrastruktur**: `Nginx`, `Apache`, `IIS`, `Cloudflare` (`Server` & `cf-ray`), `LiteSpeed`, `OpenResty`
+- **Bahasa / Framework / CMS**: `PHP`, `ASP.NET`, `Laravel`, `CodeIgniter`, `WordPress`, `Joomla`, `Moodle`, `Drupal`
+
+---
+
+## 🖥️ Tampilan & Daftar Menu TUI
+
+Saat dijalankan dengan perintah `reconsensei`, Anda akan masuk ke **Dek Operasi Intelijen**:
+
+```text
+┌──[ DEK OPERASI INTELIJEN & ENUMERASI TARGET ]─────────────────────────────────────────┐
+│  [01] 🏛️  Katalog Domain Pemerintah (.go.id) — 38 Provinsi & Seluruh Kab/Kota         │
+│  [02] 🎓  Katalog Perguruan Tinggi (.ac.id) — PTN, PTS & Poltekkes Kemenkes           │
+│  [03] 🛡️  Katalog Subdomain CSIRT Resmi (csirt.*.go.id)                              │
+│  [04] ⚡  Live Probing & Tech Fingerprint Engine 1.0 [KILLER]                         │
+│  [05] 🌐  Passive Subdomain Harvester (crt.sh Certificate Engine) [PRO]               │
+│  [06] 🛰️  Live Discovery & New Cert Feed (pull-new) [AUTO-UPGRADE]                    │
+│  [07] ➕  Inject Custom Target ke Database Lokal (reconsensei add)                    │
+│  [08] 🔍  Pencarian Cepat Domain (Search Keyword / Regex)                             │
+│  [09] 🧹  Smart Deduplicator & Normalizer (Memperbaiki File Tergabung/Corrupt)        │
+│  [10] 🎯  Google Dorks Generator (Advanced Passive Intelligence)                      │
+│  [11] 📁  Export Struktur Target Folder (Lazyhunter / Target Output)                  │
+│  [00] 🚪  Terminate Session / Keluar                                                 │
+└───────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Panduan Lengkap Setiap Menu TUI
+
+| Kode | Menu | Sub-Opsi & Aksi Lanjutan |
+| :---: | :--- | :--- |
+| **`[01]`** | **Katalog Pemerintah (`.go.id`)** | Pilih 1 dari 9 filter wilayah (`1` Kalimantan, `2` Sumatera, `3` Jawa, `4` Sulawesi, `5` Bali & Nusa Tenggara, `6` Maluku, `7` Papua, `8` Pusat & Kementerian, `9` Semua) → Simpan `.txt` atau langsung **Live Probe**. |
+| **`[02]`** | **Katalog Kampus (`.ac.id`)** | Pilih 1 dari 4 kategori (`1` PTN, `2` PTS, `3` Politeknik/Poltekkes, `4` Semua) → Simpan `.txt` atau langsung **Live Probe**. |
+| **`[03]`** | **Katalog CSIRT Resmi** | Memuat seluruh subdomain CSIRT (`category == "csirt"` atau mengandung `"csirt"`) → Simpan `csirt_indonesia.txt` atau langsung **Live Probe**. |
+| **`[04]`** | **Live Probing Engine 1.0** | Pilih sumber target: `[1]` `~/master_target_tambahan.txt`, `[2]` file `.txt` kustom, atau `[3]` input domain manual → Jalankan probe 25 thread & ekspor (`.txt` / `.csv` / `.json`). |
+| **`[05]`** | **Passive Subdomain Harvester** | Masukkan root domain (mis. `itb.ac.id`) → Ambil subdomain dari `crt.sh` → Simpan `.txt`, **Live Probe**, atau buat struktur folder target. |
+| **`[06]`** | **Live Discovery Feed (`pull-new`)** | Masukkan pola zona (default `go.id`) → Cari domain baru dari CT log yang belum ada di DB → **Auto-Inject ke DB**, simpan `.txt`, atau **Live Probe**. |
+| **`[07]`** | **Inject Custom Target** | Masukkan domain baru → Otomatis diklasifikasikan ke kategori (`csirt`, `pemerintah`, `pendidikan`, `sekolah`, `kustom`) dan disimpan ke `data/domains.json`. |
+| **`[08]`** | **Pencarian Cepat Domain** | Cari kata kunci pada field `domain` atau `name` di database → Tampilkan hingga 30 hasil awal + opsi simpan ke `.txt`. |
+| **`[09]`** | **Smart Deduplicator & Normalizer** | Masukkan satu atau beberapa path file (dipisahkan spasi) + nama output → Ekstrak, pisahkan domain tergabung, normalisasi, dan deduplikasi. |
+| **`[10]`** | **Google Dorks Generator** | Masukkan domain/pola target (default `*.go.id`) → Tampilkan 4 template dork (*Sensitive Docs*, *Admin Portals*, *Open Directories*, *CSIRT Contacts*). |
+| **`[11]`** | **Export Struktur Target Folder** | Buat folder per domain di `./target_output/` (atau direktori kustom) untuk Pemprov, CSIRT, atau daftar dari file `.txt`. |
+| **`[00]`** | **Terminate Session** | Keluar dari terminal TUI dengan aman (`0`, `00`, `exit`, `quit`). |
 
 ---
 
@@ -105,38 +171,37 @@ flowchart LR
 Seluruh logika utama berada di [`reconsensei.py`](reconsensei.py) dengan pendekatan sebagai berikut:
 
 ### 1. Sanitasi & Ekstraksi Domain (`clean_domain` & `extract_all_domains_from_text`)
-- **Boundary-aware splitting**: Sebelum melakukan tokenisasi, fungsi menyisipkan `\n` tepat setelah TLD Indonesia umum (`.go.id`, `.ac.id`, `.sch.id`, `.desa.id`, `.or.id`, `.my.id`, `.web.id`, `.co.id`, `.biz.id`) dan `.edu` jika langsung diikuti karakter alfanumerik. Ini memperbaiki file target yang rusak/tergabung tanpa pemisah (mis. `a.go.idb.go.id`).
+- **Boundary-aware splitting**: Sebelum tokenisasi, fungsi menyisipkan `\n` tepat setelah TLD Indonesia umum (`.go.id`, `.ac.id`, `.sch.id`, `.desa.id`, `.or.id`, `.my.id`, `.web.id`, `.co.id`, `.biz.id`) dan `.edu` bila langsung diikuti karakter alfanumerik. Ini memulihkan file daftar target yang rusak/tergabung tanpa pemisah (mis. `a.go.idb.go.id`).
 - **Normalisasi token (`clean_domain`)**:
   1. `strip().lower()` dan abaikan baris kosong atau komentar (`#`).
   2. Hapus prefix wildcard berulang (`*.`).
   3. Ambil host murni: buang skema (`http://`, `https://`), path (`/`), port (`:`), dan query (`?`).
   4. Hapus prefix `www.`.
   5. Tolak ekstensi non-domain (`NON_DOMAIN_EXTENSIONS`: `.txt`, `.zip`, `.pdf`, `.png`, `.jpg`, `.jpeg`, `.sh`, `.py`, `.tar`, `.gz`, `.json`, `.csv`, `.md`, `.log`, `.bak`, `.rar`).
-  6. Tolak alamat IPv4 mentah dan pastikan format memenuhi regex `^[a-z0-9][a-z0-9.-]+\.[a-z]{2,}$`.
-- **Deduplikasi**: Menggunakan `list(dict.fromkeys(...))` atau `sorted(set(...))` agar tidak ada duplikat.
+  6. Tolak IPv4 mentah dan pastikan format memenuhi regex `^[a-z0-9][a-z0-9.-]+\.[a-z]{2,}$`.
+- **Deduplikasi**: Menggunakan `list(dict.fromkeys(...))` atau `sorted(set(...))` agar output bersih tanpa duplikat.
 
 ### 2. Multi-Threaded Live Probe & Klasifikasi (`run_live_prober` & `probe_single_target`)
-- **Konkurensi**: Menggunakan `concurrent.futures.ThreadPoolExecutor(max_workers=25)` dan `as_completed(futures)` dengan `socket.setdefaulttimeout(3.5)`. Mendukung interupsi aman (`Ctrl+C`) yang membatalkan antrean future tersisa dan tetap menyimpan hasil yang sudah masuk.
+- **Konkurensi**: Menggunakan `concurrent.futures.ThreadPoolExecutor(max_workers=25)` dan `as_completed(futures)` dengan `socket.setdefaulttimeout(3.5)`. Mendukung interupsi aman (`Ctrl+C`) yang membatalkan antrean future tersisa tanpa membuang hasil yang sudah masuk.
 - **Resolusi DNS**: `socket.gethostbyname(target)` untuk IP, lalu `socket.gethostbyname_ex(target)` untuk mendeteksi CNAME/canonical host bila berbeda dari target.
-- **HTTP/HTTPS Probe**: Mencoba `https://` terlebih dahulu (dengan `ssl.CERT_NONE` agar sertifikat self-signed/expired tetap terbaca), dan hanya melakukan fallback ke `http://` jika koneksi gagal di level socket/SSL. Jika server merespons `HTTPError` (mis. `403`, `404`, `500`), status dan header tetap dicatat.
-- **Parsing Body**: Membaca maksimal **16 KB** (`resp.read(16384)`) pada respons sukses dan **4 KB** (`he.read(4096)`) pada `HTTPError` untuk mengekstrak tag `<title>` agar hemat memori dan cepat.
+- **HTTP/HTTPS Probe**: Mencoba `https://` terlebih dahulu (dengan `ssl.CERT_NONE` agar sertifikat self-signed/expired tetap terbaca), lalu fallback ke `http://` jika koneksi gagal di level socket/SSL. Jika server membalas `HTTPError` (mis. `403`, `404`, `500`), status dan header tetap dicatat.
+- **Parsing Body**: Membaca maksimal **16 KB** (`resp.read(16384)`) pada respons sukses dan **4 KB** (`he.read(4096)`) pada `HTTPError` untuk mengekstrak `<title>`.
 - **Klasifikasi Status**:
   - **ALIVE**: HTTP `200/201/204` (`OK`), `301/302/307/308` (`MOV`), `401/403` (`PRV`), `>=500` (`ERR`).
   - **DEAD**: Gagal resolusi DNS (`NXDOMAIN / Dead Host`).
   - **TIMEOUT**: DNS valid tetapi port `80` & `443` gagal dihubungi/timeout.
 
 ### 3. Tech Stack Fingerprinting (`detect_technologies`)
-- Memeriksa header `Server` (Nginx, Apache, IIS/Microsoft, Cloudflare, LiteSpeed, OpenResty) serta header `cf-ray`.
-- Memeriksa header `X-Powered-By` dan `x-aspnet` (PHP, ASP.NET).
-- Memeriksa `Set-Cookie` dan konten HTML body untuk signature framework/CMS: `laravel_session` / `laravel`, `ci_session` / `codeigniter`, `wp-content` / `wordpress`, `joomla`, `moodle`, `drupal`.
+- Memeriksa header `Server`, `cf-ray`, `X-Powered-By`, dan `x-aspnet`.
+- Memeriksa `Set-Cookie` dan konten HTML body untuk signature framework/CMS (`laravel_session`, `ci_session`, `wp-content`, `joomla`, `moodle`, `drupal`).
 
 ### 4. Passive Harvesting & Discovery (`crt` & `pull-new`)
-- Mengirim request GET ke endpoint publik `https://crt.sh/?q=%.{target}&output=json`.
-- Memecah field `name_value` per baris (`\n`), menormalisasi tiap entri dengan `clean_domain()`, dan menyaring agar hanya subdomain yang berakhiran target/zone yang diambil.
-- Khusus `pull-new`: membaca hingga `500` entri CT log pertama, membandingkan terhadap himpunan domain di `data/domains.json`, lalu menawarkan injeksi otomatis dengan kategori inferred (`csirt` jika mengandung `"csirt"`, `pemerintah` jika `.go.id`, selainnya `pendidikan`).
+- Mengirim request GET ke `https://crt.sh/?q=%.{target}&output=json`.
+- Memecah field `name_value` per baris (`\n`), menormalisasi tiap entri dengan `clean_domain()`, dan menyaring subdomain yang berakhiran target/zone.
+- Khusus `pull-new`: membaca hingga `500` entri CT log pertama, membandingkan terhadap himpunan domain di `data/domains.json`, lalu menawarkan injeksi otomatis (`csirt`, `pemerintah`, atau `pendidikan`).
 
 ### 5. Auto-Kategori Target Kustom (`add_custom_target`)
-Saat menambahkan domain ke `data/domains.json` tanpa flag `-c/--category`:
+Saat menambahkan domain ke `data/domains.json` tanpa `-c/--category`:
 - Mengandung `"csirt"` → `category="csirt"`, `subcategory="csirt"`
 - Berakhiran `go.id` → `category="pemerintah"`, `subcategory="pemda"`
 - Berakhiran `ac.id` → `category="pendidikan"`, `subcategory="pts"`
@@ -158,7 +223,7 @@ cd id-reconsensei
 chmod +x install.sh
 ./install.sh
 ```
-Script ini akan memberi izin eksekusi pada `reconsensei.py` dan membuat symlink ke `~/.local/bin/reconsensei`.
+Script ini memberi izin eksekusi pada `reconsensei.py` dan membuat symlink ke `~/.local/bin/reconsensei`.
 
 ### 3. Instalasi Manual
 ```bash
@@ -166,42 +231,27 @@ chmod +x reconsensei.py
 mkdir -p ~/.local/bin
 ln -sf "$(pwd)/reconsensei.py" ~/.local/bin/reconsensei
 ```
-Pastikan `~/.local/bin` terdaftar pada variabel `$PATH` Anda.
+Pastikan `~/.local/bin` sudah terdaftar di `$PATH` Anda.
 
 ---
 
 ## 🎮 Cara Penggunaan
 
-ReconSensei v1.0 dapat digunakan melalui **Mode Interaktif (TUI)** maupun **Mode CLI Langsung**.
+### Ringkasan Perintah CLI
 
-### Mode 1: Terminal UI Interaktif (TUI)
-Jalankan tanpa argumen:
-```bash
-reconsensei
-```
-Menu operasi yang tersedia:
-- `[01]` **Katalog Domain Pemerintah (`.go.id`)** — Filter berdasarkan wilayah (`kalimantan`, `sumatera`, `jawa`, `sulawesi`, `bali_nusa_tenggara`, `maluku`, `papua`, `pusat_dan_kementerian`, atau `semua`), lalu simpan `.txt` atau langsung Live Probe.
-- `[02]` **Katalog Perguruan Tinggi (`.ac.id`)** — Filter `ptn`, `pts`, `politeknik_poltekkes`, atau `semua`.
-- `[03]` **Katalog Subdomain CSIRT Resmi** — Daftar `csirt.*.go.id` beserta opsi simpan/probe.
-- `[04]` **Live Probing & Tech Fingerprint Engine 1.0** — Pilih sumber dari file default, file `.txt` kustom, atau input domain langsung.
-- `[05]` **Passive Subdomain Harvester (`crt.sh`)** — Ambil subdomain pasif lalu simpan `.txt`, probe langsung, atau buat folder target.
-- `[06]` **Live Discovery & New Cert Feed (`pull-new`)** — Cari domain baru dari sertifikat SSL terbaru dan injeksi ke `domains.json`.
-- `[07]` **Inject Custom Target** — Tambah domain baru ke database lokal.
-- `[08]` **Pencarian Cepat Domain** — Cari berdasarkan keyword pada field `domain` atau `name`.
-- `[09]` **Smart Deduplicator & Normalizer** — Gabungkan dan bersihkan beberapa file target sekaligus.
-- `[10]` **Google Dorks Generator** — Buat 4 kategori Google Dork pasif untuk target tertentu.
-- `[11]` **Export Struktur Target Folder** — Buat direktori `target_output/<domain>/` untuk Pemprov, CSIRT, atau dari file `.txt`.
-- `[00]` **Keluar** — Mengakhiri sesi dengan aman.
+| Subcommand | Fungsi | Contoh Cepat |
+| :--- | :--- | :--- |
+| *(tanpa argumen)* | Membuka Menu Interaktif TUI | `reconsensei` |
+| `probe` | Live DNS, HTTP status & tech stack probing | `reconsensei probe -f targets.txt -w 25 -o hasil` |
+| `crt` | Passive subdomain harvesting via `crt.sh` | `reconsensei crt unpad.ac.id` |
+| `pull-new` | Cari domain baru dari CT logs vs DB lokal | `reconsensei pull-new go.id` |
+| `add` | Tambah target kustom ke `data/domains.json` | `reconsensei add kampusbaru.ac.id` |
+| `search` | Cari domain di DB berdasarkan kata kunci | `reconsensei search "bandung" -o bdg.txt` |
+| `list` | Ekspor katalog per `--category` & `--region` | `reconsensei list --category csirt -o csirt.txt` |
+| `merge` | Sanitasi, pisahkan domain tergabung & deduplikasi | `reconsensei merge a.txt b.txt -o clean.txt` |
+| `-v` / `-h` | Cek versi (`v1.0.0`) atau bantuan CLI | `reconsensei -v` / `reconsensei -h` |
 
----
-
-### Mode 2: Perintah CLI Langsung
-
-Cek versi & bantuan:
-```bash
-reconsensei -v
-reconsensei -h
-```
+### Contoh Penggunaan Detail
 
 #### 1. `probe` — Live DNS, HTTP Status & Tech Stack Probing
 ```bash
@@ -211,7 +261,17 @@ reconsensei probe -f targets.txt -w 25 -o hasil_scan
 # Probe target langsung (satu atau dipisahkan koma)
 reconsensei probe -t jabarprov.go.id,itb.ac.id,ugm.ac.id
 ```
-*Di akhir proses probe, jika ada host yang alive, Anda dapat memilih ekspor ke `<prefix>_alive.txt`, `<prefix>_report.csv`, atau `<prefix>_report.json`.*
+Contoh output terminal saat probing:
+```text
+[ 200 OK ] jabarprov.go.id                103.xxx.xxx.xxx [Nginx,Laravel] | Portal Resmi Pemprov Jabar
+[ 301 MOV] itb.ac.id                      167.205.xxx.xxx [Cloudflare  ] | HTTP 301
+[ 403 PRV] portal.example.go.id           103.xxx.xxx.xxx [Apache,PHP  ] | HTTP 403: Forbidden
+[  DEAD  ] old-host.example.go.id         -               [-           ] | NXDOMAIN / Dead Host
+```
+Opsi ekspor di akhir probe:
+- `[1]` `<prefix>_alive.txt` — daftar domain aktif (1 domain per baris)
+- `[2]` `<prefix>_report.csv` — kolom `Domain, Status, Code, IP, Server, Tech Stack, Title`
+- `[3]` `<prefix>_report.json` — metadata lengkap termasuk `cname` dan `redirect`
 
 #### 2. `crt` — Passive Subdomain Harvester
 ```bash
@@ -267,7 +327,7 @@ id-reconsensei/
 ├── reconsensei.py         # Skrip utama (CLI Parser, TUI Engine, Prober, Harvester, Sanitizer)
 ├── install.sh             # Skrip instalasi symlink ke ~/.local/bin/reconsensei
 ├── requirements.txt       # Catatan versi Python minimum (Zero external dependencies)
-├── README.md              # Dokumentasi utama (Alur, Algoritma, dan Cara Penggunaan)
+├── README.md              # Dokumentasi utama (Fitur, Menu, Alur, Algoritma, dan Cara Penggunaan)
 ├── PROJECT_MEMORY.md      # Memori konteks proyek & panduan handover lintas AI / device / akun
 ├── LICENSE                # Lisensi MIT
 ├── .gitignore             # Aturan pengecualian file sementara (*.txt, *.csv, target_output/, dll.)
@@ -287,7 +347,7 @@ id-reconsensei/
 
 ## 🧠 Memori Proyek & Handover Lintas AI
 
-Untuk kebutuhan pengembangan lanjutan, *refactoring*, *upgrade* fitur, atau jika berpindah perangkat, akun, maupun asisten AI lain, seluruh konteks arsitektur, keputusan desain, daftar bug/keterbatasan yang diketahui, dan template prompt handover telah didokumentasikan di [`PROJECT_MEMORY.md`](PROJECT_MEMORY.md).
+Untuk kebutuhan pengembangan lanjutan, *refactoring*, *upgrade* fitur, atau jika berpindah perangkat, akun, maupun asisten AI lain, seluruh konteks arsitektur, keputusan desain, daftar keterbatasan yang diketahui, dan template prompt handover telah didokumentasikan di [`PROJECT_MEMORY.md`](PROJECT_MEMORY.md).
 
 ---
 
