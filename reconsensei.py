@@ -8,7 +8,7 @@
   ██║  ██║███████╗╚██████╗╚██████╔╝██║ ╚████║███████║███████╗██║ ╚████║███████║███████╗██║
   ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝
 ================================================================================
-  RECONSENSEI v3.0.0-PRO [KILLER EDITION] — ULTIMATE OSINT & ASSET INTELLIGENCE DECK
+  RECONSENSEI v1.0 — ULTIMATE OSINT & ASSET INTELLIGENCE DECK
   OPERATOR : wh4
   SYSTEM   : PARROT OS / DEBIAN GNU/LINUX
   SCOPE    : LIVE PROBING, ASSET INVENTORY, CT LOG HARVESTER, TECH DETECTOR
@@ -29,7 +29,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import urllib.request
 import urllib.error
 
-VERSION = "3.0.0-PRO [KILLER EDITION]"
+VERSION = "1.0.0"
 
 # Global network timeout
 socket.setdefaulttimeout(3.5)
@@ -85,7 +85,7 @@ def watermark_footer():
 
 def prompt(text=""):
     try:
-        return input(f"{G_DARK}┌─[{G_NEON}wh4@reconsensei-v3{G_DARK}]─[{C_CYAN}{text or '~'}{G_DARK}]\n{G_DARK}└──╼ {G_NEON}⚡ {RESET}").strip()
+        return input(f"{G_DARK}┌─[{G_NEON}wh4@reconsensei{G_DARK}]─[{C_CYAN}{text or '~'}{G_DARK}]\n{G_DARK}└──╼ {G_NEON}⚡ {RESET}").strip()
     except (KeyboardInterrupt, EOFError):
         print(f"\n{Y_GOLD}[!] Input dibatalkan.{RESET}")
         return "0"
@@ -188,7 +188,7 @@ def save_to_file(domains, default_filename="target_list.txt"):
         print(f"{R_RED}[✗] Gagal menulis file: {e}{RESET}")
 
 # ------------------------------------------------------------------------------
-# MULTITHREADED LIVE PROBE ENGINE 3.0
+# MULTITHREADED LIVE PROBE ENGINE 1.0
 # ------------------------------------------------------------------------------
 def probe_single_target(domain, timeout=4):
     target = clean_domain(domain)
@@ -234,7 +234,7 @@ def probe_single_target(domain, timeout=4):
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v3) AppleWebKit/537.36 Chrome/122.0 Safari/537.36",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v1.0) AppleWebKit/537.36 Chrome/122.0 Safari/537.36",
                 "Accept": "*/*"
             }
         )
@@ -281,7 +281,7 @@ def run_live_prober(domain_list, max_workers=25, export_prefix="probe_results"):
         print(f"{Y_GOLD}[!] Tidak ada target untuk di-probe.{RESET}")
         return
         
-    print(f"\n{C_CYAN}{BOLD}[⚡ LIVE PROBING & FINGERPRINTING ENGINE 3.0 ⚡]{RESET}")
+    print(f"\n{C_CYAN}{BOLD}[⚡ LIVE PROBING & FINGERPRINTING ENGINE 1.0 ⚡]{RESET}")
     print(f"{D_GREY}├── Targets : {W_WHITE}{total} domains{RESET}")
     print(f"{D_GREY}├── Threads : {W_WHITE}{max_workers} concurrent workers{RESET}")
     print(f"{D_GREY}└── Engine  : DNS + Dual-HTTP/HTTPS + Banner + Title + Tech Stack{RESET}")
@@ -382,7 +382,7 @@ def run_passive_subdomain_harvester(target_domain):
     url = f"https://crt.sh/?q=%.{target}&output=json"
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v3) AppleWebKit/537.36"}
+        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v1.0) AppleWebKit/537.36"}
     )
     
     subdomains = set()
@@ -443,7 +443,7 @@ def run_discovery_feed(zone_type="go.id"):
     url = f"https://crt.sh/?q=%.{zone}&output=json"
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v3)"}
+        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; ReconSensei-v1.0)"}
     )
     
     discovered = set()
@@ -606,7 +606,7 @@ def interactive_loop():
         print(f"{C_CYAN}│{RESET}  {G_NEON}[01]{RESET} 🏛️  Katalog Domain Pemerintah (.go.id) — 38 Provinsi & Seluruh Kab/Kota    {C_CYAN}│{RESET}")
         print(f"{C_CYAN}│{RESET}  {G_NEON}[02]{RESET} 🎓  Katalog Perguruan Tinggi (.ac.id) — PTN, PTS & Poltekkes Kemenkes       {C_CYAN}│{RESET}")
         print(f"{C_CYAN}│{RESET}  {G_NEON}[03]{RESET} 🛡️  Katalog Subdomain CSIRT Resmi (csirt.*.go.id)                         {C_CYAN}│{RESET}")
-        print(f"{C_CYAN}│{RESET}  {Y_GOLD}[04]{RESET} ⚡  {BOLD}Live Probing & Tech Fingerprint Engine 3.0{RESET} {G_NEON}[KILLER]{RESET}                 {C_CYAN}│{RESET}")
+        print(f"{C_CYAN}│{RESET}  {Y_GOLD}[04]{RESET} ⚡  {BOLD}Live Probing & Tech Fingerprint Engine 1.0{RESET} {G_NEON}[KILLER]{RESET}                 {C_CYAN}│{RESET}")
         print(f"{C_CYAN}│{RESET}  {P_PURP}[05]{RESET} 🌐  {BOLD}Passive Subdomain Harvester{RESET} (crt.sh Certificate Engine) {G_NEON}[PRO]{RESET}       {C_CYAN}│{RESET}")
         print(f"{C_CYAN}│{RESET}  {G_NEON}[06]{RESET} 🛰️  {BOLD}Live Discovery & New Cert Feed (pull-new){RESET} {G_NEON}[AUTO-UPGRADE]{RESET}             {C_CYAN}│{RESET}")
         print(f"{C_CYAN}│{RESET}  {G_NEON}[07]{RESET} ➕  Inject Custom Target ke Database Lokal (reconsensei add)               {C_CYAN}│{RESET}")
@@ -682,17 +682,19 @@ def interactive_loop():
             elif a == "2": run_live_prober(csirts, max_workers=25, export_prefix="probe_csirt")
             
         elif choice in ["4", "04"]:
+            extra_file = Path.home() / "master_target_tambahan.txt"
             print(f"\n{C_CYAN}[ SUMBER TARGET PROBE ]:{RESET}")
-            print(f" {G_NEON}[1]{RESET} File Master Tambahan (/home/wh4/master_target_tambahan.txt)")
+            print(f" {G_NEON}[1]{RESET} File Master Tambahan ({extra_file})")
             print(f" {G_NEON}[2]{RESET} File teks lain (.txt)")
             print(f" {G_NEON}[3]{RESET} Input domain langsung")
             print(f" {R_RED}[0]{RESET} Kembali")
             s = prompt("sumber")
             t_list = []
             if s == "1":
-                p = Path("/home/wh4/master_target_tambahan.txt")
-                if p.exists():
-                    with open(p) as f: t_list = extract_all_domains_from_text(f.read())
+                if extra_file.exists():
+                    with open(extra_file) as f: t_list = extract_all_domains_from_text(f.read())
+                else:
+                    print(f"{R_RED}[!] File tidak ditemukan: {extra_file}{RESET}")
             elif s == "2":
                 fn = prompt("path_file")
                 p = Path(fn).expanduser().resolve()
