@@ -1,0 +1,6687 @@
+[
+  {
+    "domain": "acehabatdayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehabatdaya Kabupaten"
+  },
+  {
+    "domain": "acehbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehbarat Kabupaten"
+  },
+  {
+    "domain": "acehbesarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehbesar Kabupaten"
+  },
+  {
+    "domain": "acehjayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehjaya Kabupaten"
+  },
+  {
+    "domain": "acehjeumpakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehjeumpa Kabupaten"
+  },
+  {
+    "domain": "acehpidiekab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehpidie Kabupaten"
+  },
+  {
+    "domain": "acehprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Aceh Provinsi"
+  },
+  {
+    "domain": "acehselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehselatan Kabupaten"
+  },
+  {
+    "domain": "acehsingkilkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehsingkil Kabupaten"
+  },
+  {
+    "domain": "acehtamiangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehtamiang Kabupaten"
+  },
+  {
+    "domain": "acehtengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehtengah Kabupaten"
+  },
+  {
+    "domain": "acehtenggarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehtenggara Kabupaten"
+  },
+  {
+    "domain": "acehtimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehtimur Kabupaten"
+  },
+  {
+    "domain": "acehutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Acehutara Kabupaten"
+  },
+  {
+    "domain": "asahankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Asahan Kabupaten"
+  },
+  {
+    "domain": "babelprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Babel Provinsi"
+  },
+  {
+    "domain": "bandaacehkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bandaaceh Kota"
+  },
+  {
+    "domain": "bandarlampungkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bandarlampung Kota"
+  },
+  {
+    "domain": "bangka.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bangka"
+  },
+  {
+    "domain": "bangkabaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bang Kabupatenarat Kabupaten"
+  },
+  {
+    "domain": "bangkalankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bangkalan Kabupaten"
+  },
+  {
+    "domain": "bangkaselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bangkaselatan Kabupaten"
+  },
+  {
+    "domain": "bangkatengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bangkatengah Kabupaten"
+  },
+  {
+    "domain": "banyuasinkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Banyuasin Kabupaten"
+  },
+  {
+    "domain": "batam.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Batam"
+  },
+  {
+    "domain": "belitung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Belitung"
+  },
+  {
+    "domain": "belitungtimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Belitungtimur Kabupaten"
+  },
+  {
+    "domain": "bengkulukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bengkulu Kota"
+  },
+  {
+    "domain": "bengkuluprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bengkulu Provinsi"
+  },
+  {
+    "domain": "bengkuluselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bengkuluselatan Kabupaten"
+  },
+  {
+    "domain": "bengkulutengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bengkulutengah Kabupaten"
+  },
+  {
+    "domain": "bengkuluutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bengkuluutara Kabupaten"
+  },
+  {
+    "domain": "bintankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bintan Kabupaten"
+  },
+  {
+    "domain": "bukittinggikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Bukittinggi Kota"
+  },
+  {
+    "domain": "deliserdangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Deliserdang Kabupaten"
+  },
+  {
+    "domain": "dumai.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Dumai"
+  },
+  {
+    "domain": "dumaikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Dumai Kota"
+  },
+  {
+    "domain": "grobogankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Grobogan Kabupaten"
+  },
+  {
+    "domain": "iddprd-jambiprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Iddprd-Jambi Provinsi"
+  },
+  {
+    "domain": "jambikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Jambi Kota"
+  },
+  {
+    "domain": "jambiprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Jambi Provinsi"
+  },
+  {
+    "domain": "jombangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Jombang Kabupaten"
+  },
+  {
+    "domain": "kamparkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Kampar Kabupaten"
+  },
+  {
+    "domain": "karokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Karo Kabupaten"
+  },
+  {
+    "domain": "kepriprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Kepri Provinsi"
+  },
+  {
+    "domain": "lahatkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lahat Kabupaten"
+  },
+  {
+    "domain": "lampungbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampungbarat Kabupaten"
+  },
+  {
+    "domain": "lampungprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampung Provinsi"
+  },
+  {
+    "domain": "lampungselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampungselatan Kabupaten"
+  },
+  {
+    "domain": "lampungtengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampungtengah Kabupaten"
+  },
+  {
+    "domain": "lampungtimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampungtimur Kabupaten"
+  },
+  {
+    "domain": "lampungutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lampungutara Kabupaten"
+  },
+  {
+    "domain": "langkatkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Langkat Kabupaten"
+  },
+  {
+    "domain": "langsakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Langsa Kota"
+  },
+  {
+    "domain": "lhokseumawekota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lhokseumawe Kota"
+  },
+  {
+    "domain": "lubuklinggaukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Lubuklinggau Kota"
+  },
+  {
+    "domain": "medan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Medan"
+  },
+  {
+    "domain": "metrokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Metro Kota"
+  },
+  {
+    "domain": "muaraenimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Muaraenim Kabupaten"
+  },
+  {
+    "domain": "muarojambikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Muarojambi Kabupaten"
+  },
+  {
+    "domain": "padang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padang"
+  },
+  {
+    "domain": "padanglawaskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padanglawas Kabupaten"
+  },
+  {
+    "domain": "padanglawasutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padanglawasutara Kabupaten"
+  },
+  {
+    "domain": "padangpanjangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padangpanjang Kota"
+  },
+  {
+    "domain": "padangpariamankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padangpariaman Kabupaten"
+  },
+  {
+    "domain": "padangsidimpuankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Padangsidimpuan Kota"
+  },
+  {
+    "domain": "pagaralamkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pagaralam Kota"
+  },
+  {
+    "domain": "palembang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Palembang"
+  },
+  {
+    "domain": "pariamankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pariaman Kota"
+  },
+  {
+    "domain": "pegundunganbintangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pegundunganbintang Kabupaten"
+  },
+  {
+    "domain": "pegununganbintangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pegununganbintang Kabupaten"
+  },
+  {
+    "domain": "pekanbaru.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pekanbaru"
+  },
+  {
+    "domain": "pemkomedan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pemkomedan"
+  },
+  {
+    "domain": "pesawarankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pesawaran Kabupaten"
+  },
+  {
+    "domain": "prabumulihkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Prabumulih Kota"
+  },
+  {
+    "domain": "pringsewukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Pringsewu Kabupaten"
+  },
+  {
+    "domain": "rembangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Rembang Kabupaten"
+  },
+  {
+    "domain": "riau.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Riau"
+  },
+  {
+    "domain": "rohil.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Rohil"
+  },
+  {
+    "domain": "sabangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Sabang Kota"
+  },
+  {
+    "domain": "siak.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Siak"
+  },
+  {
+    "domain": "simalungunkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Simalungun Kabupaten"
+  },
+  {
+    "domain": "subulussalamkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Subulussalam Kota"
+  },
+  {
+    "domain": "sumbarprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Sumbar Provinsi"
+  },
+  {
+    "domain": "sumedangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Sumedang Kabupaten"
+  },
+  {
+    "domain": "sumselprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Sumsel Provinsi"
+  },
+  {
+    "domain": "sumutprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Sumut Provinsi"
+  },
+  {
+    "domain": "tanggamus.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Tanggamus"
+  },
+  {
+    "domain": "tanjungpinangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Tanjungpinang Kota"
+  },
+  {
+    "domain": "tapanuliselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Tapanuliselatan Kabupaten"
+  },
+  {
+    "domain": "tapanulitengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Tapanulitengah Kabupaten"
+  },
+  {
+    "domain": "tapanuliutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Tapanuliutara Kabupaten"
+  },
+  {
+    "domain": "toba.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Toba"
+  },
+  {
+    "domain": "waykanankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sumatera",
+    "name": "Waykanan Kabupaten"
+  },
+  {
+    "domain": "bandung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bandung"
+  },
+  {
+    "domain": "bandungbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bandungbarat Kabupaten"
+  },
+  {
+    "domain": "bandungkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bandung Kabupaten"
+  },
+  {
+    "domain": "banjarbarukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjarbaru Kota"
+  },
+  {
+    "domain": "banjarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjar Kabupaten"
+  },
+  {
+    "domain": "banjarkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjar Kota"
+  },
+  {
+    "domain": "banjarmasin.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjarmasin"
+  },
+  {
+    "domain": "banjarmasinkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjarmasin Kota"
+  },
+  {
+    "domain": "banjarnegarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banjarnegara Kabupaten"
+  },
+  {
+    "domain": "bantenprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banten Provinsi"
+  },
+  {
+    "domain": "bantulkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bantul Kabupaten"
+  },
+  {
+    "domain": "banyumaskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banyumas Kabupaten"
+  },
+  {
+    "domain": "banyuwangikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Banyuwangi Kabupaten"
+  },
+  {
+    "domain": "batangharikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Batanghari Kabupaten"
+  },
+  {
+    "domain": "batangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Batang Kabupaten"
+  },
+  {
+    "domain": "batubarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Batubara Kabupaten"
+  },
+  {
+    "domain": "batukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Batu Kota"
+  },
+  {
+    "domain": "bekasikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bekasi Kabupaten"
+  },
+  {
+    "domain": "bekasikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bekasi Kota"
+  },
+  {
+    "domain": "blitarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Blitar Kabupaten"
+  },
+  {
+    "domain": "blitarkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Blitar Kota"
+  },
+  {
+    "domain": "blorakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Blora Kabupaten"
+  },
+  {
+    "domain": "bogorkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bogor Kabupaten"
+  },
+  {
+    "domain": "bogorkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bogor Kota"
+  },
+  {
+    "domain": "bojonegorokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bojonegoro Kabupaten"
+  },
+  {
+    "domain": "bondowosokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Bondowoso Kabupaten"
+  },
+  {
+    "domain": "boyolalikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Boyolali Kabupaten"
+  },
+  {
+    "domain": "brebeskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Brebes Kabupaten"
+  },
+  {
+    "domain": "cilacapkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Cilacap Kabupaten"
+  },
+  {
+    "domain": "cilegon.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Cilegon"
+  },
+  {
+    "domain": "cirebonkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Cirebon Kabupaten"
+  },
+  {
+    "domain": "cirebonkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Cirebon Kota"
+  },
+  {
+    "domain": "demakkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Demak Kabupaten"
+  },
+  {
+    "domain": "depok.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Depok"
+  },
+  {
+    "domain": "dkijakarta.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Dkijakarta"
+  },
+  {
+    "domain": "gresikkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Gresik Kabupaten"
+  },
+  {
+    "domain": "gunungkidulkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Gunungkidul Kabupaten"
+  },
+  {
+    "domain": "jabarprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jabar Provinsi"
+  },
+  {
+    "domain": "jakarta.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jakarta"
+  },
+  {
+    "domain": "jatengprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jateng Provinsi"
+  },
+  {
+    "domain": "jatimprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jatim Provinsi"
+  },
+  {
+    "domain": "jemberkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jember Kabupaten"
+  },
+  {
+    "domain": "jepara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jepara"
+  },
+  {
+    "domain": "jogjaprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Jogja Provinsi"
+  },
+  {
+    "domain": "karanganyarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Karanganyar Kabupaten"
+  },
+  {
+    "domain": "kebumenkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kebumen Kabupaten"
+  },
+  {
+    "domain": "kedirikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kediri Kabupaten"
+  },
+  {
+    "domain": "kedirikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kediri Kota"
+  },
+  {
+    "domain": "kendalkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kendal Kabupaten"
+  },
+  {
+    "domain": "klatenkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Klaten Kabupaten"
+  },
+  {
+    "domain": "kuduskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kudus Kabupaten"
+  },
+  {
+    "domain": "kulonprogokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Kulonprogo Kabupaten"
+  },
+  {
+    "domain": "labuhanbatukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Labuhanbatu Kabupaten"
+  },
+  {
+    "domain": "labuhanbatuselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Labuhanbatuselatan Kabupaten"
+  },
+  {
+    "domain": "labuhanbatuutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Labuhanbatuutara Kabupaten"
+  },
+  {
+    "domain": "lamongankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Lamongan Kabupaten"
+  },
+  {
+    "domain": "lebak.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Lebak"
+  },
+  {
+    "domain": "lumajangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Lumajang Kabupaten"
+  },
+  {
+    "domain": "madiunkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Madiun Kabupaten"
+  },
+  {
+    "domain": "madiunkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Madiun Kota"
+  },
+  {
+    "domain": "magelangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Magelang Kabupaten"
+  },
+  {
+    "domain": "magelangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Magelang Kota"
+  },
+  {
+    "domain": "magetankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Magetan Kabupaten"
+  },
+  {
+    "domain": "malangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Malang Kabupaten"
+  },
+  {
+    "domain": "malangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Malang Kota"
+  },
+  {
+    "domain": "mojokertokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Mojokerto Kabupaten"
+  },
+  {
+    "domain": "mojokertokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Mojokerto Kota"
+  },
+  {
+    "domain": "nganjukkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Nganjuk Kabupaten"
+  },
+  {
+    "domain": "ngawikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Ngawi Kabupaten"
+  },
+  {
+    "domain": "pacitankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pacitan Kabupaten"
+  },
+  {
+    "domain": "pamekasan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pamekasan"
+  },
+  {
+    "domain": "pandeglangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pandeglang Kabupaten"
+  },
+  {
+    "domain": "pasuruankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pasuruan Kabupaten"
+  },
+  {
+    "domain": "pasuruankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pasuruan Kota"
+  },
+  {
+    "domain": "pati.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pati"
+  },
+  {
+    "domain": "pekalongankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pekalongan Kabupaten"
+  },
+  {
+    "domain": "pekalongankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pekalongan Kota"
+  },
+  {
+    "domain": "pemalangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Pemalang Kabupaten"
+  },
+  {
+    "domain": "ponorogo.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Ponorogo"
+  },
+  {
+    "domain": "probolinggokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Probolinggo Kabupaten"
+  },
+  {
+    "domain": "probolinggokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Probolinggo Kota"
+  },
+  {
+    "domain": "purbalinggakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Purbalingga Kabupaten"
+  },
+  {
+    "domain": "purworejokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Purworejo Kabupaten"
+  },
+  {
+    "domain": "salatiga.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Salatiga"
+  },
+  {
+    "domain": "sampangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sampang Kabupaten"
+  },
+  {
+    "domain": "semarangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Semarang Kabupaten"
+  },
+  {
+    "domain": "semarangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Semarang Kota"
+  },
+  {
+    "domain": "serangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Serang Kabupaten"
+  },
+  {
+    "domain": "serangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Serang Kota"
+  },
+  {
+    "domain": "sidoarjokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sidoarjo Kabupaten"
+  },
+  {
+    "domain": "situbondokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Situbondo Kabupaten"
+  },
+  {
+    "domain": "slemankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sleman Kabupaten"
+  },
+  {
+    "domain": "solokkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Solok Kabupaten"
+  },
+  {
+    "domain": "solokkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Solok Kota"
+  },
+  {
+    "domain": "solokselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Solokselatan Kabupaten"
+  },
+  {
+    "domain": "sragenkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sragen Kabupaten"
+  },
+  {
+    "domain": "sukabumikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Su Kabupatenumi Kabupaten"
+  },
+  {
+    "domain": "sukabumikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Su Kabupatenumi Kota"
+  },
+  {
+    "domain": "sukoharjokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sukoharjo Kabupaten"
+  },
+  {
+    "domain": "sumenepkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Sumenep Kabupaten"
+  },
+  {
+    "domain": "surabaya.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Surabaya"
+  },
+  {
+    "domain": "surakartakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Surakarta Kota"
+  },
+  {
+    "domain": "tangerangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tangerang Kabupaten"
+  },
+  {
+    "domain": "tangerangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tangerang Kota"
+  },
+  {
+    "domain": "tangerangselatankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tangerangselatan Kota"
+  },
+  {
+    "domain": "tasikmalayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tasikmalaya Kabupaten"
+  },
+  {
+    "domain": "tasikmalayakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tasikmalaya Kota"
+  },
+  {
+    "domain": "tegalkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tegal Kabupaten"
+  },
+  {
+    "domain": "tegalkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tegal Kota"
+  },
+  {
+    "domain": "temanggungkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Temanggung Kabupaten"
+  },
+  {
+    "domain": "trenggalekkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Trenggalek Kabupaten"
+  },
+  {
+    "domain": "tubankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tuban Kabupaten"
+  },
+  {
+    "domain": "tulungagung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Tulungagung"
+  },
+  {
+    "domain": "wonogirikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Wonogiri Kabupaten"
+  },
+  {
+    "domain": "wonosobokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Wonosobo Kabupaten"
+  },
+  {
+    "domain": "yogyakarta.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "jawa",
+    "name": "Yogyakarta"
+  },
+  {
+    "domain": "alorkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Alor Kabupaten"
+  },
+  {
+    "domain": "badungkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Badung Kabupaten"
+  },
+  {
+    "domain": "baliprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Bali Provinsi"
+  },
+  {
+    "domain": "banglikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Bangli Kabupaten"
+  },
+  {
+    "domain": "belukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Belu Kabupaten"
+  },
+  {
+    "domain": "bimakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Bima Kabupaten"
+  },
+  {
+    "domain": "bimakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Bima Kota"
+  },
+  {
+    "domain": "bulelengkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Buleleng Kabupaten"
+  },
+  {
+    "domain": "denpasarkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Denpasar Kota"
+  },
+  {
+    "domain": "dompukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Dompu Kabupaten"
+  },
+  {
+    "domain": "endekab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Ende Kabupaten"
+  },
+  {
+    "domain": "florestimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Florestimur Kabupaten"
+  },
+  {
+    "domain": "gianyarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Gianyar Kabupaten"
+  },
+  {
+    "domain": "jembranakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Jembrana Kabupaten"
+  },
+  {
+    "domain": "karangasemkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Karangasem Kabupaten"
+  },
+  {
+    "domain": "klungkung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Klungkung"
+  },
+  {
+    "domain": "kupangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Kupang Kabupaten"
+  },
+  {
+    "domain": "kupangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Kupang Kota"
+  },
+  {
+    "domain": "lembata.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lembata"
+  },
+  {
+    "domain": "lembatakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lembata Kabupaten"
+  },
+  {
+    "domain": "lombokbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lombokbarat Kabupaten"
+  },
+  {
+    "domain": "lomboktengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lomboktengah Kabupaten"
+  },
+  {
+    "domain": "lomboktimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lomboktimur Kabupaten"
+  },
+  {
+    "domain": "lombokutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Lombokutara Kabupaten"
+  },
+  {
+    "domain": "malakakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Malaka Kabupaten"
+  },
+  {
+    "domain": "manggarai.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggarai"
+  },
+  {
+    "domain": "manggaraibarat.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggaraibarat"
+  },
+  {
+    "domain": "manggaraibaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggaraibarat Kabupaten"
+  },
+  {
+    "domain": "manggaraikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggarai Kabupaten"
+  },
+  {
+    "domain": "manggaraitimur.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggaraitimur"
+  },
+  {
+    "domain": "manggaraitimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Manggaraitimur Kabupaten"
+  },
+  {
+    "domain": "mataramkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Mataram Kota"
+  },
+  {
+    "domain": "ngada.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Ngada"
+  },
+  {
+    "domain": "ngadakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Ngada Kabupaten"
+  },
+  {
+    "domain": "ntbprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Ntb Provinsi"
+  },
+  {
+    "domain": "nttprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Ntt Provinsi"
+  },
+  {
+    "domain": "rotendao.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Rotendao"
+  },
+  {
+    "domain": "rotendaokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Rotendao Kabupaten"
+  },
+  {
+    "domain": "saburaijua.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Saburaijua"
+  },
+  {
+    "domain": "saburaijuakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Saburaijua Kabupaten"
+  },
+  {
+    "domain": "sikkakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sikka Kabupaten"
+  },
+  {
+    "domain": "sumbabarat.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbabarat"
+  },
+  {
+    "domain": "sumbabaratdayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbabaratdaya Kabupaten"
+  },
+  {
+    "domain": "sumbabaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbabarat Kabupaten"
+  },
+  {
+    "domain": "sumbatengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbatengah Kabupaten"
+  },
+  {
+    "domain": "sumbatimur.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbatimur"
+  },
+  {
+    "domain": "sumbatimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbatimur Kabupaten"
+  },
+  {
+    "domain": "sumbawabaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbawabarat Kabupaten"
+  },
+  {
+    "domain": "sumbawakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Sumbawa Kabupaten"
+  },
+  {
+    "domain": "tabanankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Tabanan Kabupaten"
+  },
+  {
+    "domain": "timortengahselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Timortengahselatan Kabupaten"
+  },
+  {
+    "domain": "timortenggahutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "bali_nusa_tenggara",
+    "name": "Timortenggahutara Kabupaten"
+  },
+  {
+    "domain": "balikpapan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Balikpapan"
+  },
+  {
+    "domain": "baritokuala.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Baritokuala"
+  },
+  {
+    "domain": "baritoutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Baritoutara Kabupaten"
+  },
+  {
+    "domain": "bengkayangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Bengkayang Kabupaten"
+  },
+  {
+    "domain": "beraukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Berau Kabupaten"
+  },
+  {
+    "domain": "bontang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Bontang"
+  },
+  {
+    "domain": "bontangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Bontang Kota"
+  },
+  {
+    "domain": "bulungan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Bulungan"
+  },
+  {
+    "domain": "kalbarprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kalbar Provinsi"
+  },
+  {
+    "domain": "kalselprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kalsel Provinsi"
+  },
+  {
+    "domain": "kaltaraprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kaltara Provinsi"
+  },
+  {
+    "domain": "kalteng.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kalteng"
+  },
+  {
+    "domain": "kaltengprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kalteng Provinsi"
+  },
+  {
+    "domain": "kaltimprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kaltim Provinsi"
+  },
+  {
+    "domain": "kapuashulu.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kapuashulu"
+  },
+  {
+    "domain": "kapuaskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kapuas Kabupaten"
+  },
+  {
+    "domain": "katingankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Katingan Kabupaten"
+  },
+  {
+    "domain": "kayongutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kayongutara Kabupaten"
+  },
+  {
+    "domain": "ketapangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Ketapang Kabupaten"
+  },
+  {
+    "domain": "kotabarukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": " Kotabaru Kabupaten"
+  },
+  {
+    "domain": "kuburaya.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kuburaya"
+  },
+  {
+    "domain": "kuburayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kuburaya Kabupaten"
+  },
+  {
+    "domain": "kutaibaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kutaibarat Kabupaten"
+  },
+  {
+    "domain": "kutaikartanegara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kutaikartanegara"
+  },
+  {
+    "domain": "kutaimatim.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Kutaimatim"
+  },
+  {
+    "domain": "lamandaukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Lamandau Kabupaten"
+  },
+  {
+    "domain": "landak.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Landak"
+  },
+  {
+    "domain": "landakkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Landak Kabupaten"
+  },
+  {
+    "domain": "malinau.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Malinau"
+  },
+  {
+    "domain": "mempawahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Mempawah Kabupaten"
+  },
+  {
+    "domain": "murungrayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Murungraya Kabupaten"
+  },
+  {
+    "domain": "nunukan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Nunukan"
+  },
+  {
+    "domain": "nunukankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Nunukan Kabupaten"
+  },
+  {
+    "domain": "palangkaraya.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Palangkaraya"
+  },
+  {
+    "domain": "paserkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Paser Kabupaten"
+  },
+  {
+    "domain": "penajamkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Penajam Kabupaten"
+  },
+  {
+    "domain": "pontianak.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Pontianak"
+  },
+  {
+    "domain": "pontianakkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Pontianak Kota"
+  },
+  {
+    "domain": "pulangpisaukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Pulangpisau Kabupaten"
+  },
+  {
+    "domain": "samarinda.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Samarinda"
+  },
+  {
+    "domain": "samarindakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Samarinda Kota"
+  },
+  {
+    "domain": "sambas.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Sambas"
+  },
+  {
+    "domain": "sanggau.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Sanggau"
+  },
+  {
+    "domain": "sekadaukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Sekadau Kabupaten"
+  },
+  {
+    "domain": "seruyankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Seruyan Kabupaten"
+  },
+  {
+    "domain": "singkawang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Singkawang"
+  },
+  {
+    "domain": "singkawangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Singkawang Kota"
+  },
+  {
+    "domain": "sintang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Sintang"
+  },
+  {
+    "domain": "sukamarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Sukamara Kabupaten"
+  },
+  {
+    "domain": "tabalongkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tabalong Kabupaten"
+  },
+  {
+    "domain": "tanahbumbukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tanahbumbu Kabupaten"
+  },
+  {
+    "domain": "tanahlautkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tanahlaut Kabupaten"
+  },
+  {
+    "domain": "tanahtidungkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tanahtidung Kabupaten"
+  },
+  {
+    "domain": "tapinkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tapin Kabupaten"
+  },
+  {
+    "domain": "tarakan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tarakan"
+  },
+  {
+    "domain": "tarakankota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "kalimantan",
+    "name": "Tarakan Kota"
+  },
+  {
+    "domain": "banggai.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Banggai"
+  },
+  {
+    "domain": "banggaikep.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Banggaikep"
+  },
+  {
+    "domain": "banggailautkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Banggailaut Kabupaten"
+  },
+  {
+    "domain": "bantaengkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bantaeng Kabupaten"
+  },
+  {
+    "domain": "barrukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Barru Kabupaten"
+  },
+  {
+    "domain": "baubau.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Baubau"
+  },
+  {
+    "domain": "baubaukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Baubau Kota"
+  },
+  {
+    "domain": "bitung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bitung"
+  },
+  {
+    "domain": "bitungkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bitung Kota"
+  },
+  {
+    "domain": "boalemo.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Boalemo"
+  },
+  {
+    "domain": "boalemokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Boalemo Kabupaten"
+  },
+  {
+    "domain": "bolmong.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bolmong"
+  },
+  {
+    "domain": "bombana.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bombana"
+  },
+  {
+    "domain": "bombanakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bombana Kabupaten"
+  },
+  {
+    "domain": "bonebolango.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bonebolango"
+  },
+  {
+    "domain": "bonebolangokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bonebolango Kabupaten"
+  },
+  {
+    "domain": "bulukumbakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Bulukumba Kabupaten"
+  },
+  {
+    "domain": "buolkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Buol Kabupaten"
+  },
+  {
+    "domain": "buton.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Buton"
+  },
+  {
+    "domain": "butonkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Buton Kabupaten"
+  },
+  {
+    "domain": "butonselatan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Butonselatan"
+  },
+  {
+    "domain": "butontengah.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Butontengah"
+  },
+  {
+    "domain": "butontengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Butontengah Kabupaten"
+  },
+  {
+    "domain": "butonutara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Butonutara"
+  },
+  {
+    "domain": "donggalakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Donggala Kabupaten"
+  },
+  {
+    "domain": "enrekangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Enrekang Kabupaten"
+  },
+  {
+    "domain": "gorontalokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Gorontalo Kabupaten"
+  },
+  {
+    "domain": "gorontalokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Gorontalo Kota"
+  },
+  {
+    "domain": "gorontaloprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Gorontalo Provinsi"
+  },
+  {
+    "domain": "gorontaloutara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Gorontaloutara"
+  },
+  {
+    "domain": "gowa.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Gowa"
+  },
+  {
+    "domain": "jenepontokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Jeneponto Kabupaten"
+  },
+  {
+    "domain": "kendarikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kendari Kota"
+  },
+  {
+    "domain": "kepulauanselayar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kepulauanselayar"
+  },
+  {
+    "domain": "kolaka.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kolaka"
+  },
+  {
+    "domain": "kolakakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kolaka Kabupaten"
+  },
+  {
+    "domain": "kolakatimur.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kolakatimur"
+  },
+  {
+    "domain": "kolakatimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kolakatimur Kabupaten"
+  },
+  {
+    "domain": "kolakautara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Kolakautara"
+  },
+  {
+    "domain": "konawe.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konawe"
+  },
+  {
+    "domain": "konawekepulauankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konawekepulauan Kabupaten"
+  },
+  {
+    "domain": "konaweselatan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konaweselatan"
+  },
+  {
+    "domain": "konaweselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konaweselatan Kabupaten"
+  },
+  {
+    "domain": "konaweutara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konaweutara"
+  },
+  {
+    "domain": "konaweutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Konaweutara Kabupaten"
+  },
+  {
+    "domain": "kotamobagu.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": " Kotamobagu"
+  },
+  {
+    "domain": "luwu.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Luwu"
+  },
+  {
+    "domain": "luwukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Luwu Kabupaten"
+  },
+  {
+    "domain": "luwutimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Luwutimur Kabupaten"
+  },
+  {
+    "domain": "luwuutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Luwuutara Kabupaten"
+  },
+  {
+    "domain": "majene.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Majene"
+  },
+  {
+    "domain": "makassar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Makassar"
+  },
+  {
+    "domain": "makassarkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Makassar Kota"
+  },
+  {
+    "domain": "mamasa.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamasa"
+  },
+  {
+    "domain": "mamasakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamasa Kabupaten"
+  },
+  {
+    "domain": "mamuju.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamuju"
+  },
+  {
+    "domain": "mamujukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamuju Kabupaten"
+  },
+  {
+    "domain": "mamujutengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamujutengah Kabupaten"
+  },
+  {
+    "domain": "mamujuutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Mamujuutara Kabupaten"
+  },
+  {
+    "domain": "manado.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Manado"
+  },
+  {
+    "domain": "manadokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Manado Kota"
+  },
+  {
+    "domain": "maroskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Maros Kabupaten"
+  },
+  {
+    "domain": "minahasa.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Minahasa"
+  },
+  {
+    "domain": "minahasaselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Minahasaselatan Kabupaten"
+  },
+  {
+    "domain": "minahasatenggarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Minahasatenggara Kabupaten"
+  },
+  {
+    "domain": "minahasautarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Minahasautara Kabupaten"
+  },
+  {
+    "domain": "morowali.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Morowali"
+  },
+  {
+    "domain": "morowalikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Morowali Kabupaten"
+  },
+  {
+    "domain": "morowaliutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Morowaliutara Kabupaten"
+  },
+  {
+    "domain": "muna.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Muna"
+  },
+  {
+    "domain": "munabarat.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Munabarat"
+  },
+  {
+    "domain": "munabaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Munabarat Kabupaten"
+  },
+  {
+    "domain": "munakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Muna Kabupaten"
+  },
+  {
+    "domain": "palopokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Palopo Kota"
+  },
+  {
+    "domain": "palukota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Palu Kota"
+  },
+  {
+    "domain": "pangkepkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Pangkep Kabupaten"
+  },
+  {
+    "domain": "pareparekota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Parepare Kota"
+  },
+  {
+    "domain": "parigimoutongkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Parigimoutong Kabupaten"
+  },
+  {
+    "domain": "pasangkayu.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Pasangkayu"
+  },
+  {
+    "domain": "pasangkayukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Pasangkayu Kabupaten"
+  },
+  {
+    "domain": "pinrangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Pinrang Kabupaten"
+  },
+  {
+    "domain": "pohuwato.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Pohuwato"
+  },
+  {
+    "domain": "posokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Poso Kabupaten"
+  },
+  {
+    "domain": "sangihe.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sangihe"
+  },
+  {
+    "domain": "selayarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Selayar Kabupaten"
+  },
+  {
+    "domain": "sigi.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sigi"
+  },
+  {
+    "domain": "sinjaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sinjai Kabupaten"
+  },
+  {
+    "domain": "sitaro.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sitaro"
+  },
+  {
+    "domain": "sitarokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sitaro Kabupaten"
+  },
+  {
+    "domain": "soppeng.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Soppeng"
+  },
+  {
+    "domain": "sulbarprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sulbar Provinsi"
+  },
+  {
+    "domain": "sulselprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sulsel Provinsi"
+  },
+  {
+    "domain": "sulteng.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sulteng"
+  },
+  {
+    "domain": "sultengprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sulteng Provinsi"
+  },
+  {
+    "domain": "sultraprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sultra Provinsi"
+  },
+  {
+    "domain": "sulutprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Sulut Provinsi"
+  },
+  {
+    "domain": "takalar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Takalar"
+  },
+  {
+    "domain": "talaudkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Talaud Kabupaten"
+  },
+  {
+    "domain": "tanahtorajakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tanahtoraja Kabupaten"
+  },
+  {
+    "domain": "tanatoraja.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tanatoraja"
+  },
+  {
+    "domain": "tojounauna.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tojounauna"
+  },
+  {
+    "domain": "tolitoli.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tolitoli"
+  },
+  {
+    "domain": "tolitolikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tolitoli Kabupaten"
+  },
+  {
+    "domain": "tomohon.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Tomohon"
+  },
+  {
+    "domain": "torajautarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Torajautara Kabupaten"
+  },
+  {
+    "domain": "wajo.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Wajo"
+  },
+  {
+    "domain": "wakatobi.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Wakatobi"
+  },
+  {
+    "domain": "wakatobikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "sulawesi",
+    "name": "Wakatobi Kabupaten"
+  },
+  {
+    "domain": "ambon.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Ambon"
+  },
+  {
+    "domain": "aru-kepulauan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Aru-Kepulauan"
+  },
+  {
+    "domain": "barut.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Barut"
+  },
+  {
+    "domain": "burukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Buru Kabupaten"
+  },
+  {
+    "domain": "buruselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Buruselatan Kabupaten"
+  },
+  {
+    "domain": "garutkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Garut Kabupaten"
+  },
+  {
+    "domain": "kepulauansulakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Kepulauansula Kabupaten"
+  },
+  {
+    "domain": "malukubaratdayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Malukubaratdaya Kabupaten"
+  },
+  {
+    "domain": "malukuprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Maluku Provinsi"
+  },
+  {
+    "domain": "malukutengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Malukutengah Kabupaten"
+  },
+  {
+    "domain": "malukutenggarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Malukutenggara Kabupaten"
+  },
+  {
+    "domain": "malutprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Malut Provinsi"
+  },
+  {
+    "domain": "morotaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Morotai Kabupaten"
+  },
+  {
+    "domain": "pulautaliabukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Pulautaliabu Kabupaten"
+  },
+  {
+    "domain": "serambagianbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Serambagianbarat Kabupaten"
+  },
+  {
+    "domain": "serambagiantimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Serambagiantimur Kabupaten"
+  },
+  {
+    "domain": "ternatekota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Ternate Kota"
+  },
+  {
+    "domain": "tidorekota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Tidore Kota"
+  },
+  {
+    "domain": "tualkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "maluku",
+    "name": "Tual Kota"
+  },
+  {
+    "domain": "asmatkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Asmat Kabupaten"
+  },
+  {
+    "domain": "biaknumforkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Biaknumfor Kabupaten"
+  },
+  {
+    "domain": "bovendigoelkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Bovendigoel Kabupaten"
+  },
+  {
+    "domain": "deiyaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Deiyai Kabupaten"
+  },
+  {
+    "domain": "dogiyaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Dogiyai Kabupaten"
+  },
+  {
+    "domain": "fakfakkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Fakfak Kabupaten"
+  },
+  {
+    "domain": "intanjayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Intanjaya Kabupaten"
+  },
+  {
+    "domain": "jayapurakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Jayapura Kabupaten"
+  },
+  {
+    "domain": "jayapurakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Jayapura Kota"
+  },
+  {
+    "domain": "jayawijayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Jayawijaya Kabupaten"
+  },
+  {
+    "domain": "kaimanakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Kaimana Kabupaten"
+  },
+  {
+    "domain": "keeromkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Keerom Kabupaten"
+  },
+  {
+    "domain": "kepulauanyapenkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Kepulauanyapen Kabupaten"
+  },
+  {
+    "domain": "mamberamorayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Mamberamoraya Kabupaten"
+  },
+  {
+    "domain": "mamberamotengahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Mamberamotengah Kabupaten"
+  },
+  {
+    "domain": "manokwarikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Manokwari Kabupaten"
+  },
+  {
+    "domain": "manokwariselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Manokwariselatan Kabupaten"
+  },
+  {
+    "domain": "mappikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Mappi Kabupaten"
+  },
+  {
+    "domain": "maybratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Maybrat Kabupaten"
+  },
+  {
+    "domain": "meraukekab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Merauke Kabupaten"
+  },
+  {
+    "domain": "mimikakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Mimika Kabupaten"
+  },
+  {
+    "domain": "nabirekab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Nabire Kabupaten"
+  },
+  {
+    "domain": "paniaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Paniai Kabupaten"
+  },
+  {
+    "domain": "papua.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papua"
+  },
+  {
+    "domain": "papuabaratdayaprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papuabaratdaya Provinsi"
+  },
+  {
+    "domain": "papuabaratprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papuabarat Provinsi"
+  },
+  {
+    "domain": "papuapegununganprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papuapegunungan Provinsi"
+  },
+  {
+    "domain": "papuaselatanprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papuaselatan Provinsi"
+  },
+  {
+    "domain": "papuatengahprov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Papuatengah Provinsi"
+  },
+  {
+    "domain": "puncakjayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Puncakjaya Kabupaten"
+  },
+  {
+    "domain": "puncakkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Puncak Kabupaten"
+  },
+  {
+    "domain": "rajaampatkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Rajaampat Kabupaten"
+  },
+  {
+    "domain": "sarmini.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Sarmini"
+  },
+  {
+    "domain": "sorongkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Sorong Kabupaten"
+  },
+  {
+    "domain": "sorongkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Sorong Kota"
+  },
+  {
+    "domain": "sorongselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Sorongselatan Kabupaten"
+  },
+  {
+    "domain": "supiorikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Supiori Kabupaten"
+  },
+  {
+    "domain": "tambrauwkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Tambrauw Kabupaten"
+  },
+  {
+    "domain": "telukbintunikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Telukbintuni Kabupaten"
+  },
+  {
+    "domain": "telukwondamakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Telukwondama Kabupaten"
+  },
+  {
+    "domain": "tolikarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Tolikara Kabupaten"
+  },
+  {
+    "domain": "waropenkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Waropen Kabupaten"
+  },
+  {
+    "domain": "yahukimokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Yahukimo Kabupaten"
+  },
+  {
+    "domain": "yalimokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemda",
+    "region": "papua",
+    "name": "Yalimo Kabupaten"
+  },
+  {
+    "domain": "agamkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Agam Kabupaten"
+  },
+  {
+    "domain": "anambaskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Anambas Kabupaten"
+  },
+  {
+    "domain": "balangankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Balangan Kabupaten"
+  },
+  {
+    "domain": "barsel.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Barsel"
+  },
+  {
+    "domain": "bartim.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bartim"
+  },
+  {
+    "domain": "benermeriahkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Benermeriah Kabupaten"
+  },
+  {
+    "domain": "bengkalis.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bengkalis"
+  },
+  {
+    "domain": "binjaikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Binjai Kota"
+  },
+  {
+    "domain": "bolmutkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bolmut Kabupaten"
+  },
+  {
+    "domain": "bolselkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bolsel Kabupaten"
+  },
+  {
+    "domain": "boltimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Boltim Kabupaten"
+  },
+  {
+    "domain": "bona.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bona"
+  },
+  {
+    "domain": "bonikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Boni Kabupaten"
+  },
+  {
+    "domain": "bssn.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bssn"
+  },
+  {
+    "domain": "bungokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Bungo Kabupaten"
+  },
+  {
+    "domain": "ciamiskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Ciamis Kabupaten"
+  },
+  {
+    "domain": "cianjurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Cianjur Kabupaten"
+  },
+  {
+    "domain": "dairikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Dairi Kabupaten"
+  },
+  {
+    "domain": "data.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Data"
+  },
+  {
+    "domain": "dharmasrayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Dharmasraya Kabupaten"
+  },
+  {
+    "domain": "empatlawangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Empatlawang Kabupaten"
+  },
+  {
+    "domain": "gayolueskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Gayolues Kabupaten"
+  },
+  {
+    "domain": "gunungmas.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Gunungmas"
+  },
+  {
+    "domain": "gunungsitolikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Gunungsitoli Kota"
+  },
+  {
+    "domain": "halbarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Halbar Kabupaten"
+  },
+  {
+    "domain": "halselkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Halsel Kabupaten"
+  },
+  {
+    "domain": "haltengkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Halteng Kabupaten"
+  },
+  {
+    "domain": "haltimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Haltim Kabupaten"
+  },
+  {
+    "domain": "halutkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Halut Kabupaten"
+  },
+  {
+    "domain": "hsskab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Hss Kabupaten"
+  },
+  {
+    "domain": "hstantengah.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Hstantengah"
+  },
+  {
+    "domain": "hsukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Hsu Kabupaten"
+  },
+  {
+    "domain": "humbanghasundutankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Humbanghasundutan Kabupaten"
+  },
+  {
+    "domain": "idbungokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Idbungo Kabupaten"
+  },
+  {
+    "domain": "indragirihilir.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Indragirihilir"
+  },
+  {
+    "domain": "indragirihulu.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Indragirihulu"
+  },
+  {
+    "domain": "indramayukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Indramayu Kabupaten"
+  },
+  {
+    "domain": "kab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": " Kabupaten"
+  },
+  {
+    "domain": "kambarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kambar Kabupaten"
+  },
+  {
+    "domain": "karawangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Karawang Kabupaten"
+  },
+  {
+    "domain": "karimunkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Karimun Kabupaten"
+  },
+  {
+    "domain": "kaurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kaur Kabupaten"
+  },
+  {
+    "domain": "kepahiangkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kepahiang Kabupaten"
+  },
+  {
+    "domain": "kepulauantanimbarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kepulauantanimbar Kabupaten"
+  },
+  {
+    "domain": "kerincikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kerinci Kabupaten"
+  },
+  {
+    "domain": "kobar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kobar"
+  },
+  {
+    "domain": "konawakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Konawa Kabupaten"
+  },
+  {
+    "domain": "kota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": " Kota"
+  },
+  {
+    "domain": "kotimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kotim Kabupaten"
+  },
+  {
+    "domain": "kuansing.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kuansing"
+  },
+  {
+    "domain": "kubar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kubar"
+  },
+  {
+    "domain": "kukarkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kukar Kabupaten"
+  },
+  {
+    "domain": "kunawekepulauan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kunawekepulauan"
+  },
+  {
+    "domain": "kuningankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kuningan Kabupaten"
+  },
+  {
+    "domain": "kutimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Kutim Kabupaten"
+  },
+  {
+    "domain": "lannijayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Lannijaya Kabupaten"
+  },
+  {
+    "domain": "lebongkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Lebong Kabupaten"
+  },
+  {
+    "domain": "limapuluhkotakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Limapuluh Kota Kabupaten"
+  },
+  {
+    "domain": "linggakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Lingga Kabupaten"
+  },
+  {
+    "domain": "mahakambulurankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mahakambuluran Kabupaten"
+  },
+  {
+    "domain": "mahakamulukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mahakamulu Kabupaten"
+  },
+  {
+    "domain": "majalengkakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Majalengka Kabupaten"
+  },
+  {
+    "domain": "mandailingnatal.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mandailingnatal"
+  },
+  {
+    "domain": "melawikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Melawi Kabupaten"
+  },
+  {
+    "domain": "mentawaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mentawai Kabupaten"
+  },
+  {
+    "domain": "meranginkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Merangin Kabupaten"
+  },
+  {
+    "domain": "merantikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Meranti Kabupaten"
+  },
+  {
+    "domain": "mesujikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mesuji Kabupaten"
+  },
+  {
+    "domain": "minselkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Minsel Kabupaten"
+  },
+  {
+    "domain": "minut.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Minut"
+  },
+  {
+    "domain": "mitrakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mitra Kabupaten"
+  },
+  {
+    "domain": "mubakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Muba Kabupaten"
+  },
+  {
+    "domain": "mukomukokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Mukomuko Kabupaten"
+  },
+  {
+    "domain": "muratara.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Muratara"
+  },
+  {
+    "domain": "musirowas.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Musirowas"
+  },
+  {
+    "domain": "naganrayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Naganraya Kabupaten"
+  },
+  {
+    "domain": "nagekeokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Nagekeo Kabupaten"
+  },
+  {
+    "domain": "natunakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Natuna Kabupaten"
+  },
+  {
+    "domain": "ndugakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Nduga Kabupaten"
+  },
+  {
+    "domain": "nias.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Nias"
+  },
+  {
+    "domain": "niasbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Niasbarat Kabupaten"
+  },
+  {
+    "domain": "niasselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Niasselatan Kabupaten"
+  },
+  {
+    "domain": "niasutarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Niasutara Kabupaten"
+  },
+  {
+    "domain": "oginkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Ogin Kabupaten"
+  },
+  {
+    "domain": "oi.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Oi"
+  },
+  {
+    "domain": "oki.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Oki"
+  },
+  {
+    "domain": "okukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Oku Kabupaten"
+  },
+  {
+    "domain": "okus.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Okus"
+  },
+  {
+    "domain": "okut.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Okut"
+  },
+  {
+    "domain": "pahuwatokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pahuwato Kabupaten"
+  },
+  {
+    "domain": "pakpakbharatkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pakpakbharat Kabupaten"
+  },
+  {
+    "domain": "pali.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pali"
+  },
+  {
+    "domain": "pangandarankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pangandaran Kabupaten"
+  },
+  {
+    "domain": "pangkalpinangkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pangkalpinang Kota"
+  },
+  {
+    "domain": "pasamanbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pasamanbarat Kabupaten"
+  },
+  {
+    "domain": "pasamankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pasaman Kabupaten"
+  },
+  {
+    "domain": "payakumbuhkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Payakumbuh Kota"
+  },
+  {
+    "domain": "pegununganarfakkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pegununganarfak Kabupaten"
+  },
+  {
+    "domain": "pelalawankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pelalawan Kabupaten"
+  },
+  {
+    "domain": "pematangsiantarkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pematangsiantar Kota"
+  },
+  {
+    "domain": "pemkosiantar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pemkosiantar"
+  },
+  {
+    "domain": "pesisirbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pesisirbarat Kabupaten"
+  },
+  {
+    "domain": "pesisirselatankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pesisirselatan Kabupaten"
+  },
+  {
+    "domain": "pesselkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pessel Kabupaten"
+  },
+  {
+    "domain": "pidiejayakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Pidiejaya Kabupaten"
+  },
+  {
+    "domain": "polman.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Polman"
+  },
+  {
+    "domain": "prov.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": " Provinsi"
+  },
+  {
+    "domain": "purwakartakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Purwakarta Kabupaten"
+  },
+  {
+    "domain": "rejanglebongkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Rejanglebong Kabupaten"
+  },
+  {
+    "domain": "rohankab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Rohan Kabupaten"
+  },
+  {
+    "domain": "samosirkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Samosir Kabupaten"
+  },
+  {
+    "domain": "sarolangunkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sarolangun Kabupaten"
+  },
+  {
+    "domain": "sarolangunsub.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sarolangunsub"
+  },
+  {
+    "domain": "sawahluntokota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sawahlunto Kota"
+  },
+  {
+    "domain": "selumakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Seluma Kabupaten"
+  },
+  {
+    "domain": "serdangbedagaikab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Serdangbedagai Kabupaten"
+  },
+  {
+    "domain": "sibolgakota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sibolga Kota"
+  },
+  {
+    "domain": "sidrap.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sidrap"
+  },
+  {
+    "domain": "sidrapkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sidrap Kabupaten"
+  },
+  {
+    "domain": "sijunjung.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sijunjung"
+  },
+  {
+    "domain": "sikakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sika Kabupaten"
+  },
+  {
+    "domain": "simeuluekab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Simeulue Kabupaten"
+  },
+  {
+    "domain": "subang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Subang"
+  },
+  {
+    "domain": "sungaipenuhkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sungaipenuh Kota"
+  },
+  {
+    "domain": "sungaiperuhkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sungaiperuh Kota"
+  },
+  {
+    "domain": "sungeipenuh.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Sungeipenuh"
+  },
+  {
+    "domain": "tanahdatar.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tanahdatar"
+  },
+  {
+    "domain": "tanjabbaratkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tanjabbarat Kabupaten"
+  },
+  {
+    "domain": "tanjabtimkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tanjabtim Kabupaten"
+  },
+  {
+    "domain": "tanjabtimurkab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tanjabtimur Kabupaten"
+  },
+  {
+    "domain": "tanjungbalaikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tanjungbalai Kota"
+  },
+  {
+    "domain": "tatanan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tatanan"
+  },
+  {
+    "domain": "tebingtinggikota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tebingtinggi Kota"
+  },
+  {
+    "domain": "tebokab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tebo Kabupaten"
+  },
+  {
+    "domain": "tepalkota.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tepal Kota"
+  },
+  {
+    "domain": "tjoeka.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tjoeka"
+  },
+  {
+    "domain": "tts.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tts"
+  },
+  {
+    "domain": "ttukab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Ttu Kabupaten"
+  },
+  {
+    "domain": "tubaba.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tubaba"
+  },
+  {
+    "domain": "tulabangbawang.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Tulabangbawang"
+  },
+  {
+    "domain": "utarakab.go.id",
+    "category": "pemerintah",
+    "subcategory": "pusat",
+    "region": "pusat_dan_kementerian",
+    "name": "Utara Kabupaten"
+  },
+  {
+    "domain": "ipb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "IPB"
+  },
+  {
+    "domain": "itb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "ITB"
+  },
+  {
+    "domain": "its.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "ITS"
+  },
+  {
+    "domain": "ub.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UB"
+  },
+  {
+    "domain": "ugm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UGM"
+  },
+  {
+    "domain": "ui.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UI"
+  },
+  {
+    "domain": "unair.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNAIR"
+  },
+  {
+    "domain": "unand.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNAND"
+  },
+  {
+    "domain": "undiksha.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNDIKSHA"
+  },
+  {
+    "domain": "undip.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNDIP"
+  },
+  {
+    "domain": "unej.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNEJ"
+  },
+  {
+    "domain": "unesa.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNESA"
+  },
+  {
+    "domain": "unhas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNHAS"
+  },
+  {
+    "domain": "unila.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNILA"
+  },
+  {
+    "domain": "unipa.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNIPA"
+  },
+  {
+    "domain": "unj.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNJ"
+  },
+  {
+    "domain": "unja.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNJA"
+  },
+  {
+    "domain": "unkhair.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNKHAIR"
+  },
+  {
+    "domain": "unmul.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNMUL"
+  },
+  {
+    "domain": "unpad.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNPAD"
+  },
+  {
+    "domain": "unpatti.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNPATTI"
+  },
+  {
+    "domain": "unram.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNRAM"
+  },
+  {
+    "domain": "unri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNRI"
+  },
+  {
+    "domain": "uns.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNS"
+  },
+  {
+    "domain": "unsil.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNSIL"
+  },
+  {
+    "domain": "unsoed.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNSOED"
+  },
+  {
+    "domain": "unsrat.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNSRAT"
+  },
+  {
+    "domain": "unsri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNSRI"
+  },
+  {
+    "domain": "unsub.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNSUB"
+  },
+  {
+    "domain": "untad.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNTAD"
+  },
+  {
+    "domain": "untirta.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNTIRTA"
+  },
+  {
+    "domain": "unud.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNUD"
+  },
+  {
+    "domain": "uny.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UNY"
+  },
+  {
+    "domain": "upnjatim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UPNJATIM"
+  },
+  {
+    "domain": "upnvj.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UPNVJ"
+  },
+  {
+    "domain": "upnyk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "UPNYK"
+  },
+  {
+    "domain": "usu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "ptn",
+    "region": "nasional",
+    "name": "USU"
+  },
+  {
+    "domain": "amikom.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "AMIKOM"
+  },
+  {
+    "domain": "atmajaya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ATMAJAYA"
+  },
+  {
+    "domain": "bangkabelitung.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "BANGKABELITUNG"
+  },
+  {
+    "domain": "bengkuluprov.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "BENGKULUPROV"
+  },
+  {
+    "domain": "binadarma.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "BINADARMA"
+  },
+  {
+    "domain": "binus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "BINUS"
+  },
+  {
+    "domain": "dinus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "DINUS"
+  },
+  {
+    "domain": "esaunggul.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ESAUNGGUL"
+  },
+  {
+    "domain": "gunadarma.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "GUNADARMA"
+  },
+  {
+    "domain": "iain-ambon.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-AMBON"
+  },
+  {
+    "domain": "iain-bone.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-BONE"
+  },
+  {
+    "domain": "iain-fathul-muluk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-FATHUL-MULUK"
+  },
+  {
+    "domain": "iain-gorontalo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-GORONTALO"
+  },
+  {
+    "domain": "iain-manado.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-MANADO"
+  },
+  {
+    "domain": "iain-palangkaraya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-PALANGKARAYA"
+  },
+  {
+    "domain": "iain-pekalongan.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-PEKALONGAN"
+  },
+  {
+    "domain": "iain-salatiga.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-SALATIGA"
+  },
+  {
+    "domain": "iain-samarinda.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-SAMARINDA"
+  },
+  {
+    "domain": "iain-sorong.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-SORONG"
+  },
+  {
+    "domain": "iain-surakarta.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-SURAKARTA"
+  },
+  {
+    "domain": "iain-ternate.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAIN-TERNATE"
+  },
+  {
+    "domain": "iainbengkulu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINBENGKULU"
+  },
+  {
+    "domain": "iainkendari.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINKENDARI"
+  },
+  {
+    "domain": "iainkudus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINKUDUS"
+  },
+  {
+    "domain": "iainpalu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINPALU"
+  },
+  {
+    "domain": "iainpare.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINPARE"
+  },
+  {
+    "domain": "iainptk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINPTK"
+  },
+  {
+    "domain": "iainpurwokerto.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "IAINPURWOKERTO"
+  },
+  {
+    "domain": "isbi-papua.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISBI-PAPUA"
+  },
+  {
+    "domain": "isi-dps.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISI-DPS"
+  },
+  {
+    "domain": "isi-padangpanjang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISI-PADANGPANJANG"
+  },
+  {
+    "domain": "isi-ska.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISI-SKA"
+  },
+  {
+    "domain": "isi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISI"
+  },
+  {
+    "domain": "isu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ISU"
+  },
+  {
+    "domain": "itenas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ITENAS"
+  },
+  {
+    "domain": "itera.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ITERA"
+  },
+  {
+    "domain": "itk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ITK"
+  },
+  {
+    "domain": "janabadra.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "JANABADRA"
+  },
+  {
+    "domain": "maranatha.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "MARANATHA"
+  },
+  {
+    "domain": "mercubuana.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "MERCUBUANA"
+  },
+  {
+    "domain": "musamus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "MUSAMUS"
+  },
+  {
+    "domain": "pens.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PENS"
+  },
+  {
+    "domain": "petra.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PETRA"
+  },
+  {
+    "domain": "pknkf.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PKNKF"
+  },
+  {
+    "domain": "pnb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PNB"
+  },
+  {
+    "domain": "pnj.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PNJ"
+  },
+  {
+    "domain": "pnp.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PNP"
+  },
+  {
+    "domain": "polban.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLBAN"
+  },
+  {
+    "domain": "poliban.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIBAN"
+  },
+  {
+    "domain": "polibatam.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIBATAM"
+  },
+  {
+    "domain": "polije.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIJE"
+  },
+  {
+    "domain": "polimdo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIMDO"
+  },
+  {
+    "domain": "polimedia.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIMEDIA"
+  },
+  {
+    "domain": "polimedrin.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIMEDRIN"
+  },
+  {
+    "domain": "polinela.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLINELA"
+  },
+  {
+    "domain": "polinema.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLINEMA"
+  },
+  {
+    "domain": "polines.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLINES"
+  },
+  {
+    "domain": "politala.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLITALA"
+  },
+  {
+    "domain": "poliupg.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIUPG"
+  },
+  {
+    "domain": "poliwangi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLIWANGI"
+  },
+  {
+    "domain": "polmed.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLMED"
+  },
+  {
+    "domain": "polnam.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLNAM"
+  },
+  {
+    "domain": "polnep.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLNEP"
+  },
+  {
+    "domain": "polnepapua.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLNEPAPUA"
+  },
+  {
+    "domain": "polnes.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLNES"
+  },
+  {
+    "domain": "polsri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLSRI"
+  },
+  {
+    "domain": "poltesa.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POLTESA"
+  },
+  {
+    "domain": "potensi-utama.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "POTENSI-UTAMA"
+  },
+  {
+    "domain": "ppns.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "PPNS"
+  },
+  {
+    "domain": "radenfatah.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "RADENFATAH"
+  },
+  {
+    "domain": "smb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "SMB"
+  },
+  {
+    "domain": "stainkepri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STAINKEPRI"
+  },
+  {
+    "domain": "stih-biak.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIH-BIAK"
+  },
+  {
+    "domain": "stikes-bali.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-BALI"
+  },
+  {
+    "domain": "stikes-borneo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-BORNEO"
+  },
+  {
+    "domain": "stikes-husada.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-HUSADA"
+  },
+  {
+    "domain": "stikes-mega-rezky.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-MEGA-REZKY"
+  },
+  {
+    "domain": "stikes-nusantara-kupang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-NUSANTARA-KUPANG"
+  },
+  {
+    "domain": "stikes-papua.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKES-PAPUA"
+  },
+  {
+    "domain": "stikom-bali.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKOM-BALI"
+  },
+  {
+    "domain": "stikom.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKOM"
+  },
+  {
+    "domain": "stikubank.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIKUBANK"
+  },
+  {
+    "domain": "stipar-triatmajaya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "STIPAR-TRIATMAJAYA"
+  },
+  {
+    "domain": "teknokrat.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "TEKNOKRAT"
+  },
+  {
+    "domain": "telkomuniversity.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "TELKOMUNIVERSITY"
+  },
+  {
+    "domain": "teukuumar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "TEUKUUMAR"
+  },
+  {
+    "domain": "trisakti.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "TRISAKTI"
+  },
+  {
+    "domain": "trunojoyo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "TRUNOJOYO"
+  },
+  {
+    "domain": "uad.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UAD"
+  },
+  {
+    "domain": "uajy.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UAJY"
+  },
+  {
+    "domain": "ubaya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UBAYA"
+  },
+  {
+    "domain": "ubb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UBB"
+  },
+  {
+    "domain": "ubk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UBK"
+  },
+  {
+    "domain": "ubl.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UBL"
+  },
+  {
+    "domain": "ubt.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UBT"
+  },
+  {
+    "domain": "udb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UDB"
+  },
+  {
+    "domain": "uho.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UHO"
+  },
+  {
+    "domain": "uib.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIB"
+  },
+  {
+    "domain": "uigm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIGM"
+  },
+  {
+    "domain": "uii.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UII"
+  },
+  {
+    "domain": "uika-bogor.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIKA-BOGOR"
+  },
+  {
+    "domain": "uin-alauddin.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIN-ALAUDDIN"
+  },
+  {
+    "domain": "uin-antasari.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIN-ANTASARI"
+  },
+  {
+    "domain": "uin-bandung.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIN-BANDUNG"
+  },
+  {
+    "domain": "uin-malang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIN-MALANG"
+  },
+  {
+    "domain": "uin-suka.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIN-SUKA"
+  },
+  {
+    "domain": "uinbanten.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINBANTEN"
+  },
+  {
+    "domain": "uinib.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINIB"
+  },
+  {
+    "domain": "uinjambi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINJAMBI"
+  },
+  {
+    "domain": "uinjkt.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINJKT"
+  },
+  {
+    "domain": "uinmataram.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINMATARAM"
+  },
+  {
+    "domain": "uinsaid.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSAID"
+  },
+  {
+    "domain": "uinsar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSAR"
+  },
+  {
+    "domain": "uinsby.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSBY"
+  },
+  {
+    "domain": "uinsi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSI"
+  },
+  {
+    "domain": "uinstsultan-syarifkasim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSTSULTAN-SYARIFKASIM"
+  },
+  {
+    "domain": "uinsu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UINSU"
+  },
+  {
+    "domain": "uir.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UIR"
+  },
+  {
+    "domain": "uisu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UISU"
+  },
+  {
+    "domain": "ukdw.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UKDW"
+  },
+  {
+    "domain": "ukim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UKIM"
+  },
+  {
+    "domain": "ukipaulus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UKIPAULUS"
+  },
+  {
+    "domain": "ukwms.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UKWMS"
+  },
+  {
+    "domain": "ulm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "ULM"
+  },
+  {
+    "domain": "umb.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMB"
+  },
+  {
+    "domain": "umg.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMG"
+  },
+  {
+    "domain": "umgo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMGO"
+  },
+  {
+    "domain": "umi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMI"
+  },
+  {
+    "domain": "umk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMK"
+  },
+  {
+    "domain": "umko.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMKO"
+  },
+  {
+    "domain": "umkt.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMKT"
+  },
+  {
+    "domain": "umm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMM"
+  },
+  {
+    "domain": "ump.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMP"
+  },
+  {
+    "domain": "umpa.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMPA"
+  },
+  {
+    "domain": "umrah.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMRAH"
+  },
+  {
+    "domain": "umri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMRI"
+  },
+  {
+    "domain": "ums.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMS"
+  },
+  {
+    "domain": "umsida.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMSIDA"
+  },
+  {
+    "domain": "umsu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMSU"
+  },
+  {
+    "domain": "umy.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UMY"
+  },
+  {
+    "domain": "uncender.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNCENDER"
+  },
+  {
+    "domain": "undana.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNDANA"
+  },
+  {
+    "domain": "undhirabali.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNDHIRABALI"
+  },
+  {
+    "domain": "undiknas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNDIKNAS"
+  },
+  {
+    "domain": "ung.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNG"
+  },
+  {
+    "domain": "unhi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNHI"
+  },
+  {
+    "domain": "unib.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIB"
+  },
+  {
+    "domain": "uniba.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIBA"
+  },
+  {
+    "domain": "unibi.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIBI"
+  },
+  {
+    "domain": "unidar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIDAR"
+  },
+  {
+    "domain": "unigal.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIGAL"
+  },
+  {
+    "domain": "unika.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIKA"
+  },
+  {
+    "domain": "unikarta.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIKARTA"
+  },
+  {
+    "domain": "unikom.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIKOM"
+  },
+  {
+    "domain": "unilak.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNILAK"
+  },
+  {
+    "domain": "unima.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIMA"
+  },
+  {
+    "domain": "unimal.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIMAL"
+  },
+  {
+    "domain": "unimed.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIMED"
+  },
+  {
+    "domain": "unimuda.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIMUDA"
+  },
+  {
+    "domain": "unimus.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIMUS"
+  },
+  {
+    "domain": "unipdu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIPDU"
+  },
+  {
+    "domain": "unisa-makassar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISA-MAKASSAR"
+  },
+  {
+    "domain": "unisan.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISAN"
+  },
+  {
+    "domain": "unisba.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISBA"
+  },
+  {
+    "domain": "unisbank.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISBANK"
+  },
+  {
+    "domain": "uniska-bjm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISKA-BJM"
+  },
+  {
+    "domain": "uniska-kalbar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISKA-KALBAR"
+  },
+  {
+    "domain": "uniska-kediri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISKA-KEDIRI"
+  },
+  {
+    "domain": "unisma.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISMA"
+  },
+  {
+    "domain": "unismuh.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISMUH"
+  },
+  {
+    "domain": "unisri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISRI"
+  },
+  {
+    "domain": "unissula.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNISSULA"
+  },
+  {
+    "domain": "unitri.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNITRI"
+  },
+  {
+    "domain": "uniyap.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNIYAP"
+  },
+  {
+    "domain": "unklab.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNKLAB"
+  },
+  {
+    "domain": "unm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNM"
+  },
+  {
+    "domain": "unmas-denpasar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMAS-DENPASAR"
+  },
+  {
+    "domain": "unmas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMAS"
+  },
+  {
+    "domain": "unmer.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMER"
+  },
+  {
+    "domain": "unmuhjember.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMUHJEMBER"
+  },
+  {
+    "domain": "unmuhmalang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMUHMALANG"
+  },
+  {
+    "domain": "unmuhmataram.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNMUHMATARAM"
+  },
+  {
+    "domain": "unnes.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNNES"
+  },
+  {
+    "domain": "unp.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNP"
+  },
+  {
+    "domain": "unpak.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNPAK"
+  },
+  {
+    "domain": "unpar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNPAR"
+  },
+  {
+    "domain": "unpas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNPAS"
+  },
+  {
+    "domain": "unper.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNPER"
+  },
+  {
+    "domain": "unriyo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNRIYO"
+  },
+  {
+    "domain": "unsam.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNSAM"
+  },
+  {
+    "domain": "unsika.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNSIKA"
+  },
+  {
+    "domain": "unsulbar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNSULBAR"
+  },
+  {
+    "domain": "unswagati.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNSWAGATI"
+  },
+  {
+    "domain": "untag-sby.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAG-SBY"
+  },
+  {
+    "domain": "untag-smd.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAG-SMD"
+  },
+  {
+    "domain": "untag-smg.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAG-SMG"
+  },
+  {
+    "domain": "untagcirebon.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAGCIREBON"
+  },
+  {
+    "domain": "untan.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAN"
+  },
+  {
+    "domain": "untar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNTAR"
+  },
+  {
+    "domain": "unwahas.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNWAHAS"
+  },
+  {
+    "domain": "unwar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNWAR"
+  },
+  {
+    "domain": "unwidha.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNWIDHA"
+  },
+  {
+    "domain": "unwim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNWIM"
+  },
+  {
+    "domain": "unwmataram.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UNWMATARAM"
+  },
+  {
+    "domain": "upbatam.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UPBATAM"
+  },
+  {
+    "domain": "upgris.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UPGRIS"
+  },
+  {
+    "domain": "upr.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UPR"
+  },
+  {
+    "domain": "usd.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USD"
+  },
+  {
+    "domain": "usim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USIM"
+  },
+  {
+    "domain": "usk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USK"
+  },
+  {
+    "domain": "usm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USM"
+  },
+  {
+    "domain": "ustj.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USTJ"
+  },
+  {
+    "domain": "ustjogja.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "USTJOGJA"
+  },
+  {
+    "domain": "uwgm.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UWGM"
+  },
+  {
+    "domain": "uwks-ntt.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "UWKS-NTT"
+  },
+  {
+    "domain": "warmadewa.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "WARMADEWA"
+  },
+  {
+    "domain": "widyatama.ac.id",
+    "category": "pendidikan",
+    "subcategory": "pts",
+    "region": "nasional",
+    "name": "WIDYATAMA"
+  },
+  {
+    "domain": "poltek-kupang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEK-KUPANG"
+  },
+  {
+    "domain": "poltek-malang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEK-MALANG"
+  },
+  {
+    "domain": "poltekba.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKBA"
+  },
+  {
+    "domain": "poltekkes-banjarmasin.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-BANJARMASIN"
+  },
+  {
+    "domain": "poltekkes-denpasar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-DENPASAR"
+  },
+  {
+    "domain": "poltekkes-gorontalo.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-GORONTALO"
+  },
+  {
+    "domain": "poltekkes-jayapura.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-JAYAPURA"
+  },
+  {
+    "domain": "poltekkes-kaltim.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-KALTIM"
+  },
+  {
+    "domain": "poltekkes-kendari.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-KENDARI"
+  },
+  {
+    "domain": "poltekkes-makassar.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MAKASSAR"
+  },
+  {
+    "domain": "poltekkes-malang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MALANG"
+  },
+  {
+    "domain": "poltekkes-maluku.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MALUKU"
+  },
+  {
+    "domain": "poltekkes-manado.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MANADO"
+  },
+  {
+    "domain": "poltekkes-mataram.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MATARAM"
+  },
+  {
+    "domain": "poltekkes-medan.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-MEDAN"
+  },
+  {
+    "domain": "poltekkes-padang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-PADANG"
+  },
+  {
+    "domain": "poltekkes-palangkaraya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-PALANGKARAYA"
+  },
+  {
+    "domain": "poltekkes-palembang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-PALEMBANG"
+  },
+  {
+    "domain": "poltekkes-palu.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-PALU"
+  },
+  {
+    "domain": "poltekkes-pontianak.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-PONTIANAK"
+  },
+  {
+    "domain": "poltekkes-smg.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-SMG"
+  },
+  {
+    "domain": "poltekkes-sorong.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-SORONG"
+  },
+  {
+    "domain": "poltekkes-surabaya.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-SURABAYA"
+  },
+  {
+    "domain": "poltekkes-ternate.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-TERNATE"
+  },
+  {
+    "domain": "poltekkes-tjk.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKES-TJK"
+  },
+  {
+    "domain": "poltekkesbandung.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESBANDUNG"
+  },
+  {
+    "domain": "poltekkesjakarta1.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESJAKARTA1"
+  },
+  {
+    "domain": "poltekkesjakarta2.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESJAKARTA2"
+  },
+  {
+    "domain": "poltekkesjakarta3.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESJAKARTA3"
+  },
+  {
+    "domain": "poltekkesjogja.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESJOGJA"
+  },
+  {
+    "domain": "poltekkeskupang.ac.id",
+    "category": "pendidikan",
+    "subcategory": "politeknik_poltekkes",
+    "region": "nasional",
+    "name": "POLTEKKESKUPANG"
+  },
+  {
+    "domain": "sman1bandaaceh.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1bandaaceh.sch.id"
+  },
+  {
+    "domain": "sman1banjarmasin.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1banjarmasin.sch.id"
+  },
+  {
+    "domain": "sman1medan.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1medan.sch.id"
+  },
+  {
+    "domain": "sman1padang.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1padang.sch.id"
+  },
+  {
+    "domain": "sman1palangkaraya.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1palangkaraya.sch.id"
+  },
+  {
+    "domain": "sman1pekanbaru.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1pekanbaru.sch.id"
+  },
+  {
+    "domain": "sman1pontianak.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1pontianak.sch.id"
+  },
+  {
+    "domain": "sman1samarinda.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1samarinda.sch.id"
+  },
+  {
+    "domain": "sman1tarakan.sch.id",
+    "category": "sekolah",
+    "subcategory": "sekolah",
+    "region": "nasional",
+    "name": "sman1tarakan.sch.id"
+  },
+  {
+    "domain": "csirt.bssn.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "govcsirt.bssn.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT GOVCSIRT"
+  },
+  {
+    "domain": "kemenkeu-csirt.kemenkeu.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT KEMENKEU-CSIRT"
+  },
+  {
+    "domain": "csirt.kemkes.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.kominfo.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.kemdikbud.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.esdm.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.kemenag.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.kemlu.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.kemendagri.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.bkn.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.bpom.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.bmkg.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.brin.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.bps.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "csirt.jakarta.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT CSIRT"
+  },
+  {
+    "domain": "jabarprov-csirt.jabarprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT JABARPROV-CSIRT"
+  },
+  {
+    "domain": "jatengprov-csirt.jatengprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT JATENGPROV-CSIRT"
+  },
+  {
+    "domain": "jatimprov-csirt.jatimprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT JATIMPROV-CSIRT"
+  },
+  {
+    "domain": "jogjaprov-csirt.jogjaprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT JOGJAPROV-CSIRT"
+  },
+  {
+    "domain": "bantenprov-csirt.bantenprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT BANTENPROV-CSIRT"
+  },
+  {
+    "domain": "baliprov-csirt.baliprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT BALIPROV-CSIRT"
+  },
+  {
+    "domain": "sumutprov-csirt.sumutprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT SUMUTPROV-CSIRT"
+  },
+  {
+    "domain": "sumbarprov-csirt.sumbarprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT SUMBARPROV-CSIRT"
+  },
+  {
+    "domain": "riauprov-csirt.riau.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT RIAUPROV-CSIRT"
+  },
+  {
+    "domain": "kalselprov-csirt.kalselprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT KALSELPROV-CSIRT"
+  },
+  {
+    "domain": "kaltimprov-csirt.kaltimprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT KALTIMPROV-CSIRT"
+  },
+  {
+    "domain": "sulselprov-csirt.sulselprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT SULSELPROV-CSIRT"
+  },
+  {
+    "domain": "sulutprov-csirt.sulutprov.go.id",
+    "category": "csirt",
+    "subcategory": "csirt",
+    "region": "nasional",
+    "name": "CSIRT SULUTPROV-CSIRT"
+  },
+  {
+    "domain": "papuaselatan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemprov",
+    "region": "papua",
+    "name": "Pemerintah Provinsi Papua Selatan"
+  },
+  {
+    "domain": "papuapegunungan.go.id",
+    "category": "pemerintah",
+    "subcategory": "pemprov",
+    "region": "papua",
+    "name": "Pemerintah Provinsi Papua Pegunungan"
+  }
+]
